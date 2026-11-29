@@ -1,5 +1,21 @@
 [
   {
+    "title": "ITU Sets Four-Year Priorities for Network Resilience, Connectivity and AI Standards",
+    "link": "https://circleid.com/posts/itu&#45;sets&#45;four&#45;year&#45;priorities&#45;for&#45;network&#45;resilience&#45;connectivity&#45;and&#45;ai&#45;standards",
+    "description": "Governments agreed to strengthen submarine, terrestrial and satellite networks, expand Internet access and advance AI standards, while the ITU's closing announcement leaves unresolved questions about its role in Internet governance.",
+    "pubDate": "2026-11-28T17:30:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "The First Casualty: Austerity, Accessibility and Trust in Internet Governance",
+    "link": "https://circleid.com/posts/the&#45;first&#45;casualty&#45;austerity&#45;accessibility&#45;and&#45;trust&#45;in&#45;internet&#45;governance",
+    "description": "As the Internet Governance Forum prepares for its Nairobi meeting, the author argues that budget-driven cuts to accessibility undermine institutional trust, exclude persons with disabilities and weaken the legitimacy of multistakeholder Internet governance.",
+    "pubDate": "2026-11-28T13:26:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
     "title": "ATLAS IV: Bringing Internet Users Closer to ICANN",
     "link": "https://circleid.com/posts/atlas&#45;iv&#45;bringing&#45;internet&#45;users&#45;closer&#45;to&#45;icann",
     "description": "The fourth At-Large Summit in Lisbon will focus on strengthening Internet user participation in ICANN, building trust in its governance processes and improving the exchange of information between regional communities and global policymakers.",
@@ -118,22 +134,6 @@
     "pubDate": "2026-11-25T01:19:41.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
-  },
-  {
-    "title": "Quad9 Withdraws DNS Service From France, Warns of Cross-Border Disruptions",
-    "link": "https://circleid.com/posts/quad9&#45;withdraws&#45;dns&#45;service&#45;from&#45;france&#45;warns&#45;of&#45;cross&#45;border&#45;disruptions",
-    "description": "The Swiss nonprofit has stopped resolving DNS queries from users identified as being in France following a copyright enforcement dispute, with its IP geolocation-based restrictions potentially affecting users beyond French borders.",
-    "pubDate": "2026-11-24T16:38:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Filibuster in Geneva: AI, Autonomous Weapon Systems and the Limits of Diplomacy",
-    "link": "https://circleid.com/posts/filibuster&#45;in&#45;geneva&#45;ai&#45;autonomous&#45;weapon&#45;systems&#45;and&#45;the&#45;limits&#45;of&#45;diplomacy",
-    "description": "International efforts to regulate autonomous weapons systems have stalled in Geneva, exposing divisions over binding international law as military AI advances and concerns grow over the diminishing role of human control in warfare.",
-    "pubDate": "2026-11-24T14:56:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "A new APNIC Academy experience is coming on 30 November 2026",
