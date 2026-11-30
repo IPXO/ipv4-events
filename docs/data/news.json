@@ -1,5 +1,13 @@
 [
   {
+    "title": "Cryptographers Form Group to Advise on Disclosure of Cryptographic Breaks",
+    "link": "https://circleid.com/posts/cryptographers&#45;form&#45;group&#45;to&#45;advise&#45;on&#45;disclosure&#45;of&#45;cryptographic&#45;breaks",
+    "description": "A newly formed group of 21 cryptographers will advise on responsible disclosure, communication with affected parties and cryptographic resilience amid unconfirmed speculation about advances in AI-assisted cryptanalysis.",
+    "pubDate": "2026-11-29T16:10:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
     "title": "ITU Sets Four-Year Priorities for Network Resilience, Connectivity and AI Standards",
     "link": "https://circleid.com/posts/itu&#45;sets&#45;four&#45;year&#45;priorities&#45;for&#45;network&#45;resilience&#45;connectivity&#45;and&#45;ai&#45;standards",
     "description": "Governments agreed to strengthen submarine, terrestrial and satellite networks, expand Internet access and advance AI standards, while the ITU's closing announcement leaves unresolved questions about its role in Internet governance.",
@@ -100,14 +108,6 @@
     "link": "https://circleid.com/posts/.si&#45;registrations&#45;overtake&#45;.ai&#45;as&#45;ai&#45;related&#45;domain&#45;demand&#45;shifts",
     "description": "Third-quarter data shows rising resale prices for .si and .ai domains, shifting AI-related naming preferences and a surge in short-term registrations of Slovenia's country-code domain.",
     "pubDate": "2026-11-25T16:21:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "How Do You Crawl DNSSEC at Internet Scale? Lessons from DNSXplore",
-    "link": "https://circleid.com/posts/how&#45;do&#45;you&#45;crawl&#45;dnssec&#45;at&#45;internet&#45;scale&#45;lessons&#45;from&#45;dnsxplore",
-    "description": "Monitoring DNSSEC across hundreds of millions of domains presents challenges ranging from incomplete zone file snapshots to cryptographic validation and query scheduling. DNSXplore offers a case study in measuring DNSSEC reliability over time.",
-    "pubDate": "2026-11-25T15:55:00.000Z",
     "source": "CircleID",
     "sourceIcon": "🔵"
   },
