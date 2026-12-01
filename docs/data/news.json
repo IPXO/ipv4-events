@@ -1,5 +1,53 @@
 [
   {
+    "title": "Towards scalable and trusted time-sensitive networks",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "Guest Post: Time-sensitive networks are widely used in safety-critical applications with stringent timing requirements. DNaaS aims to bridge the trust gap between DetNet service requesters and providers, allowing deterministic communication services without direct trust.",
+    "pubDate": "2026-12-01T04:20:23.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "Post-quantum cryptography is still safe",
+    "link": "https://github.com/anthropics/formal-math/tree/main/lattices",
+    "description": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows…",
+    "pubDate": "2026-12-01T01:04:14.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "IETF Wiki and Notes update",
+    "link": "http://www.ietf.org/blog/wiki-notes-update/",
+    "description": "A major upgrade to IETF wikis—authors.ietf.org, and chairs.ietf.org—has been deployed, which includes an improved editing experience and support for live collaboration, retaining markdown-based editing and 2-way Git syncing. The upgrade will be applied to wiki.ietf.org shortly an…",
+    "pubDate": "2026-11-30T18:38:00.000Z",
+    "source": "IETF",
+    "sourceIcon": "📋"
+  },
+  {
+    "title": "Who Do You Appeal to When an IP Database Relabels Your Network?",
+    "link": "https://circleid.com/posts/who&#45;do&#45;you&#45;appeal&#45;to&#45;when&#45;an&#45;ip&#45;database&#45;relabels&#45;your&#45;network",
+    "description": "Inconsistent IP geolocation and usage classifications can disrupt access to online services and affect IPv4 asset values, highlighting the need for standardized classification criteria, transparent correction procedures and predictable resolution times.",
+    "pubDate": "2026-11-30T15:55:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "What Firewall, Flow and DNS Logs Already Reveal About an Intrusion",
+    "link": "https://circleid.com/posts/what&#45;firewall&#45;flow&#45;and&#45;dns&#45;logs&#45;already&#45;reveal&#45;about&#45;an&#45;intrusion",
+    "description": "Existing firewall, network flow and DNS logs can help detect cyber intrusions. Machine-specific behavioral baselines, accurate device identification and accountable alert management are key to extracting security intelligence from routine network records.",
+    "pubDate": "2026-11-30T15:49:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Iran Threatens US-Owned Data Centers in the Middle East if War Resumes",
+    "link": "https://circleid.com/posts/iran&#45;threatens&#45;us&#45;owned&#45;data&#45;centers&#45;in&#45;the&#45;middle&#45;east&#45;if&#45;war&#45;resumes",
+    "description": "Iran's security chief has warned that Tehran would target US-owned data centers in the Middle East if military conflict resumes, threatening infrastructure being developed to support artificial intelligence.",
+    "pubDate": "2026-11-30T15:43:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
     "title": "Cryptographers Form Group to Advise on Disclosure of Cryptographic Breaks",
     "link": "https://circleid.com/posts/cryptographers&#45;form&#45;group&#45;to&#45;advise&#45;on&#45;disclosure&#45;of&#45;cryptographic&#45;breaks",
     "description": "A newly formed group of 21 cryptographers will advise on responsible disclosure, communication with affected parties and cryptographic resilience amid unconfirmed speculation about advances in AI-assisted cryptanalysis.",
@@ -64,22 +112,6 @@
     "sourceIcon": "🌏"
   },
   {
-    "title": "domain-set: Letting an Organization&#8217;s Domains Vouch for Each Other",
-    "link": "https://circleid.com/posts/domain&#45;set&#45;letting&#45;an&#45;organizations&#45;domains&#45;vouch&#45;for&#45;each&#45;other",
-    "description": "A proposed DNS-based mechanism would allow organizations to establish verifiable relationships between their domain names, potentially helping browsers, AI assistants and security tools distinguish legitimate websites from fraudulent lookalikes.",
-    "pubDate": "2026-11-26T20:31:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "FCC Authorizes SpaceX’s Million-Satellite Orbital Data Center Constellation",
-    "link": "https://circleid.com/posts/fcc&#45;authorizes&#45;spacexs&#45;million&#45;satellite&#45;orbital&#45;data&#45;center&#45;constellation",
-    "description": "US regulators have approved SpaceX's proposed orbital computing network, imposing spectrum restrictions, interference safeguards and deployment deadlines while questions remain over technical feasibility, orbital congestion and the protection of existing satellite networks.",
-    "pubDate": "2026-11-26T20:21:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "DNS topics at IETF 127",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "DNS highlights from IETF 127, ranging from a reserved private-use domain and post-quantum DNSSEC, to proposals to stop answering RRSIG and ANY queries and to revive resolverless DNS.",
@@ -102,14 +134,6 @@
     "pubDate": "2026-11-25T23:41:04.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
-  },
-  {
-    "title": ".si Registrations Overtake .ai as AI-Related Domain Demand Shifts",
-    "link": "https://circleid.com/posts/.si&#45;registrations&#45;overtake&#45;.ai&#45;as&#45;ai&#45;related&#45;domain&#45;demand&#45;shifts",
-    "description": "Third-quarter data shows rising resale prices for .si and .ai domains, shifting AI-related naming preferences and a surge in short-term registrations of Slovenia's country-code domain.",
-    "pubDate": "2026-11-25T16:21:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "Introducing Search for Agents",
@@ -172,14 +196,6 @@
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "A vulnerability does not have to exist in BGP, DNS, or another application to put those services at risk. Vulnerabilities in the underlying network stack remind operators that dependencies they rarely think about can become part of their attack surface.",
     "pubDate": "2026-11-23T05:39:14.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
-  },
-  {
-    "title": "Your elected leaders: Oanh Nguyen, NIR SIG Chair",
-    "link": "https://blog.apnic.net/category/community/",
-    "description": "Oanh Nguyen's journey through the APNIC community has taken her from learning Internet resource management to sharing her experience and helping others participate and lead. She reflects on the value of capacity building, collaboration, and creating pathways for the next generati…",
-    "pubDate": "2026-11-23T04:10:22.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
   },
@@ -260,14 +276,6 @@
     "link": "https://quad9.net/news/blog/au-revoir-france/",
     "description": "Quad9's forced withdrawal from France highlights the dangers of mandating DNS-level blocking. We explore why forcing public resolvers to act as content filters is technically flawed and threatens the open Internet.",
     "pubDate": "2026-11-17T20:24:27.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
-    "title": "Kitesurf is now open source",
-    "link": "https://blog.cloudflare.com/kitesurf/",
-    "description": "Kitesurf, our experimental browser engine for AI agents, is now open source. Inspect the code, run it locally, or deploy your own instance on Cloudflare Workers.",
-    "pubDate": "2026-11-13T20:20:21.000Z",
     "source": "Cloudflare",
     "sourceIcon": "☁️"
   },
@@ -454,14 +462,6 @@
     "pubDate": "2026-09-10T09:00:00.000Z",
     "source": "IETF",
     "sourceIcon": "📋"
-  },
-  {
-    "title": "Spurs boots VMware, cites 85% licensing saving",
-    "link": "https://www.theregister.com/on-prem/2026/09/03/spurs-boots-vmware-cites-85-licensing-saving/5294139",
-    "description": "Part of wider infrastructure replacement upgrade project with HPE",
-    "pubDate": "2026-09-03T10:00:00.000Z",
-    "source": "The Register",
-    "sourceIcon": "📰"
   },
   {
     "title": "IETF 126 Highlights",
