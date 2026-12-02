@@ -1,5 +1,37 @@
 [
   {
+    "title": "From Hitting Connect to Getting Fake AI Ads: DNS Deep Dive",
+    "link": "https://circleid.com/posts/from&#45;hitting&#45;connect&#45;to&#45;getting&#45;fake&#45;ai&#45;ads&#45;dns&#45;deep&#45;dive",
+    "description": "A DNS investigation into a phishing campaign impersonating major AI brands uncovered 128 email-connected domains, 21 malicious IP addresses and evidence suggesting that 44 domains were registered with malicious intent.",
+    "pubDate": "2026-12-01T19:05:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Squarespace Acquires .space Top-Level Domain From Radix",
+    "link": "https://circleid.com/posts/squarespace&#45;acquires&#45;.space&#45;top&#45;level&#45;domain&#45;from&#45;radix",
+    "description": "Squarespace has acquired .space from Radix, expanding into registry ownership as it pursues 15 additional top-level domains through ICANN's 2026 application round. Tucows will remain the backend registry provider.",
+    "pubDate": "2026-12-01T15:41:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Your SPF Record Can Break Without Anyone Touching It",
+    "link": "https://circleid.com/posts/your&#45;spf&#45;record&#45;can&#45;break&#45;without&#45;anyone&#45;touching&#45;it",
+    "description": "Changes to third-party email providers’ SPF records can disrupt email authentication without domain owners modifying their DNS. A study of 55,106 mail domains reveals how close many operate to SPF’s ten-lookup limit.",
+    "pubDate": "2026-12-01T15:21:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "GM October 2026: A Look at Voter Turnout",
+    "link": "https://labs.ripe.net/author/ilke-ilhan/gm-october-2026-a-look-at-voter-turnout/",
+    "description": "A change to the Articles of Association, the cost of renewing our infrastructure and a vote on what to do with the surplus all featured at the October RIPE NCC General Meeting. So what did voter turnout look like?",
+    "pubDate": "2026-12-01T13:16:50.000Z",
+    "source": "RIPE Labs",
+    "sourceIcon": "🌍"
+  },
+  {
     "title": "Towards scalable and trusted time-sensitive networks",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "Guest Post: Time-sensitive networks are widely used in safety-critical applications with stringent timing requirements. DNaaS aims to bridge the trust gap between DetNet service requesters and providers, allowing deterministic communication services without direct trust.",
@@ -76,30 +108,6 @@
     "link": "https://circleid.com/posts/atlas&#45;iv&#45;bringing&#45;internet&#45;users&#45;closer&#45;to&#45;icann",
     "description": "The fourth At-Large Summit in Lisbon will focus on strengthening Internet user participation in ICANN, building trust in its governance processes and improving the exchange of information between regional communities and global policymakers.",
     "pubDate": "2026-11-27T18:37:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "IETF 127: Post-Quantum DNSSEC, Private Domains and Changes to DNS Resolution",
-    "link": "https://circleid.com/posts/ietf&#45;127&#45;post&#45;quantum&#45;dnssec&#45;private&#45;domains&#45;and&#45;changes&#45;to&#45;dns&#45;resolution",
-    "description": "Internet engineers examined alternatives for quantum-resistant DNS signatures, proposals to retire problematic query types, private network naming under .internal and new resolution mechanisms that could reduce latency while raising authentication and privacy concerns.",
-    "pubDate": "2026-11-27T15:18:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "The Human Layer of DNS Operations: Governing Change Before It Governs You",
-    "link": "https://circleid.com/posts/the&#45;human&#45;layer&#45;of&#45;dns&#45;operations&#45;governing&#45;change&#45;before&#45;it&#45;governs&#45;you",
-    "description": "Effective DNS security extends beyond protocol defenses. Verifying change requests, assessing operational risks and maintaining reliable audit trails are essential to preventing human errors, social engineering and poorly reviewed AI-generated configurations.",
-    "pubDate": "2026-11-27T14:54:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Integrity Technology Group-Backed Actors Combine Automated and Manual Tools in Global Attack",
-    "link": "https://circleid.com/posts/integrity&#45;technology&#45;group&#45;backed&#45;actors&#45;combine&#45;automated&#45;and&#45;manual&#45;tools&#45;in&#45;global&#45;attack",
-    "description": "WhoisXML API investigates a global data theft campaign linked to Integrity Technology Group, identifying thousands of potentially affected IP addresses and additional threat-related domains through DNS records, WHOIS data and network traffic analysis.",
-    "pubDate": "2026-11-27T14:39:00.000Z",
     "source": "CircleID",
     "sourceIcon": "🔵"
   },
@@ -368,14 +376,6 @@
     "sourceIcon": "🌍"
   },
   {
-    "title": "RIPE 93 Daily Meeting Blog",
-    "link": "https://labs.ripe.net/author/ripe-ncc-commsies/ripe-93-daily-meeting-blog/",
-    "description": "RIPE 93 has kicked off in Sofia - city of wisdom, Roman ruins, and yellow brick roads. As always, you can view the slides, you can watch the recordings, but if you want to get to the bottom of what's really going on, read this daily meeting blog!",
-    "pubDate": "2026-10-26T20:51:23.000Z",
-    "source": "RIPE Labs",
-    "sourceIcon": "🌍"
-  },
-  {
     "title": "ARIN 58 Day 2 Recap",
     "link": "https://www.arin.net/blog/2026/10/23/arin-58-day-2-recap/",
     "description": "Today was the second and final day of our ARIN 58 Public Policy and Members Meeting. Thank you to all who made it a successful event!",
@@ -464,18 +464,18 @@
     "sourceIcon": "📋"
   },
   {
+    "title": "Spurs boots VMware, cites 85% licensing saving",
+    "link": "https://www.theregister.com/on-prem/2026/09/03/spurs-boots-vmware-cites-85-licensing-saving/5294139",
+    "description": "Part of wider infrastructure replacement upgrade project with HPE",
+    "pubDate": "2026-09-03T10:00:00.000Z",
+    "source": "The Register",
+    "sourceIcon": "📰"
+  },
+  {
     "title": "IETF 126 Highlights",
     "link": "http://www.ietf.org/blog/ietf126-recap/",
     "description": "The IETF 126 meeting was held 18–24 July 2026 at the Hilton Vienna Park in Vienna, Austria, and online, hosted by Cisco. The week included the IETF Hackathon and Code Sprint, the New Participants' Program, five Birds-of-a-Feather (BoF) sessions, and more than 100 working group an…",
     "pubDate": "2026-09-01T22:48:00.000Z",
-    "source": "IETF",
-    "sourceIcon": "📋"
-  },
-  {
-    "title": "Post-Quantum Authentication: Up Next",
-    "link": "http://www.ietf.org/blog/iab-pq-workshop-cfp/",
-    "description": "Post-quantum key establishment has moved from standards into deployment. Post-quantum authentication has not moved nearly as far, and specification work is no longer the only constraint. The IAB is holding a workshop in Prague on 11 and 12 October 2026 to bring deployment experie…",
-    "pubDate": "2026-08-27T18:16:00.000Z",
     "source": "IETF",
     "sourceIcon": "📋"
   }
