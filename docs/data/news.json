@@ -1,5 +1,85 @@
 [
   {
+    "title": "APNIC and NNIX launch RPKI repository mirror and local training environment in China",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "APNIC and NNIX launched a new RPKI repository mirror and demonstrated a locally hosted APNIC Academy training environment in Hangzhou, China. The initiatives aim to improve access to RPKI data and practical technical training for network engineers to deploy IPv6 and RPKI.",
+    "pubDate": "2026-12-03T01:46:40.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "Germany Authorizes Cybersecurity Agency to Order DNS Changes at Registry Level",
+    "link": "https://circleid.com/posts/germany&#45;authorizes&#45;cybersecurity&#45;agency&#45;to&#45;order&#45;dns&#45;changes&#45;at&#45;registry&#45;level",
+    "description": "Germany's cybersecurity agency can direct top-level domain registries to modify nameserver records and redirect DNS queries to counter significant security threats, with orders remaining enforceable during legal challenges.",
+    "pubDate": "2026-12-02T23:52:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Canada Confirms Government Systems Breached in Suspected AI-Assisted Cyberattack",
+    "link": "https://circleid.com/posts/canada&#45;confirms&#45;government&#45;systems&#45;breached&#45;in&#45;suspected&#45;ai&#45;assisted&#45;cyberattack",
+    "description": "Canada warns of potential disruptions to government websites and online services as authorities address security vulnerabilities following a suspected AI-assisted cyberattack, with similar incidents reported in the UK and European Commission.",
+    "pubDate": "2026-12-02T20:17:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Africa&#8217;s Digital Sovereignty: When Experts Follow Headlines Instead of Research",
+    "link": "https://circleid.com/posts/africas&#45;digital&#45;sovereignty&#45;when&#45;experts&#45;follow&#45;headlines&#45;instead&#45;of&#45;research",
+    "description": "Africa's pursuit of digital sovereignty requires rigorous research into infrastructure ownership, technological dependencies and institutional capacity, moving beyond geopolitical narratives toward evidence-based policies that serve the continent's development priorities.",
+    "pubDate": "2026-12-02T20:11:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Known Expands Advisory Council to Advance DNS-Based AI Agent Identity",
+    "link": "https://circleid.com/posts/known&#45;expands&#45;advisory&#45;council&#45;to&#45;advance&#45;dns&#45;based&#45;ai&#45;agent&#45;identity",
+    "description": "Known has appointed four advisors to broaden adoption of an open, DNS-based identity framework designed to establish accountability for autonomous AI agents operating across organizational and platform boundaries.",
+    "pubDate": "2026-12-02T19:33:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "How Microsoft&#8217;s Exchange Outage Cascaded Across the Globe",
+    "link": "https://circleid.com/posts/how&#45;microsofts&#45;exchange&#45;outage&#45;cascaded&#45;across&#45;the&#45;globe",
+    "description": "Kentik traffic data reveals how Microsoft's November Exchange Online outage spread across global infrastructure, with automated failover overloading functioning servers and repeated client connection attempts complicating recovery.",
+    "pubDate": "2026-12-02T15:46:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Varlock is joining Cloudflare",
+    "link": "https://varlock.dev",
+    "description": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+    "pubDate": "2026-12-02T14:00:00.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "Changing Responsibility for IoT and Device Security",
+    "link": "https://labs.ripe.net/author/kathleen_moriarty/changing-responsibility-for-iot-and-device-security/",
+    "description": "A shop owner buying a new fridge shouldn’t need to be an expert in Internet security. After a series of attacks on supermarket refrigeration systems in Europe, Kathleen Moriarty looks at what manufacturers can do to make connected devices secure by default.",
+    "pubDate": "2026-12-02T12:36:55.000Z",
+    "source": "RIPE Labs",
+    "sourceIcon": "🌍"
+  },
+  {
+    "title": "A Meshtastic–MeshCore Bridge at RIPE 93: What I Built, What It Measured, and What It Didn’t",
+    "link": "https://labs.ripe.net/author/fernandodpr/a-meshtasticmeshcore-bridge-at-ripe-93-what-i-built-what-it-measured-and-what-it-didnt/",
+    "description": "There’s something in the air at RIPE Meetings. A small experiment in Sofia set out to connect two radio chat networks and ended up giving us a snapshot of the traffic one radio could hear from the meeting venue.",
+    "pubDate": "2026-12-02T10:54:41.000Z",
+    "source": "RIPE Labs",
+    "sourceIcon": "🌍"
+  },
+  {
+    "title": "Changing responsibility for IoT and device security",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "Guest Post: Insecure IoT devices can expose businesses and critical systems to attack. Clearer vendor guidance and visible built-in protections can help shift responsibility from buyers to vendors and promote security by design and by default.",
+    "pubDate": "2026-12-02T05:44:38.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
     "title": "From Hitting Connect to Getting Fake AI Ads: DNS Deep Dive",
     "link": "https://circleid.com/posts/from&#45;hitting&#45;connect&#45;to&#45;getting&#45;fake&#45;ai&#45;ads&#45;dns&#45;deep&#45;dive",
     "description": "A DNS investigation into a phishing campaign impersonating major AI brands uncovered 128 email-connected domains, 21 malicious IP addresses and evidence suggesting that 44 domains were registered with malicious intent.",
@@ -72,46 +152,6 @@
     "sourceIcon": "🔵"
   },
   {
-    "title": "Iran Threatens US-Owned Data Centers in the Middle East if War Resumes",
-    "link": "https://circleid.com/posts/iran&#45;threatens&#45;us&#45;owned&#45;data&#45;centers&#45;in&#45;the&#45;middle&#45;east&#45;if&#45;war&#45;resumes",
-    "description": "Iran's security chief has warned that Tehran would target US-owned data centers in the Middle East if military conflict resumes, threatening infrastructure being developed to support artificial intelligence.",
-    "pubDate": "2026-11-30T15:43:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Cryptographers Form Group to Advise on Disclosure of Cryptographic Breaks",
-    "link": "https://circleid.com/posts/cryptographers&#45;form&#45;group&#45;to&#45;advise&#45;on&#45;disclosure&#45;of&#45;cryptographic&#45;breaks",
-    "description": "A newly formed group of 21 cryptographers will advise on responsible disclosure, communication with affected parties and cryptographic resilience amid unconfirmed speculation about advances in AI-assisted cryptanalysis.",
-    "pubDate": "2026-11-29T16:10:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "ITU Sets Four-Year Priorities for Network Resilience, Connectivity and AI Standards",
-    "link": "https://circleid.com/posts/itu&#45;sets&#45;four&#45;year&#45;priorities&#45;for&#45;network&#45;resilience&#45;connectivity&#45;and&#45;ai&#45;standards",
-    "description": "Governments agreed to strengthen submarine, terrestrial and satellite networks, expand Internet access and advance AI standards, while the ITU's closing announcement leaves unresolved questions about its role in Internet governance.",
-    "pubDate": "2026-11-28T17:30:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "The First Casualty: Austerity, Accessibility and Trust in Internet Governance",
-    "link": "https://circleid.com/posts/the&#45;first&#45;casualty&#45;austerity&#45;accessibility&#45;and&#45;trust&#45;in&#45;internet&#45;governance",
-    "description": "As the Internet Governance Forum prepares for its Nairobi meeting, the author argues that budget-driven cuts to accessibility undermine institutional trust, exclude persons with disabilities and weaken the legitimacy of multistakeholder Internet governance.",
-    "pubDate": "2026-11-28T13:26:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "ATLAS IV: Bringing Internet Users Closer to ICANN",
-    "link": "https://circleid.com/posts/atlas&#45;iv&#45;bringing&#45;internet&#45;users&#45;closer&#45;to&#45;icann",
-    "description": "The fourth At-Large Summit in Lisbon will focus on strengthening Internet user participation in ICANN, building trust in its governance processes and improving the exchange of information between regional communities and global policymakers.",
-    "pubDate": "2026-11-27T18:37:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "Five things I learned in five years of attending APNIC conferences",
     "link": "https://blog.apnic.net/category/community/",
     "description": "Guest Post: Tsung-Yi condenses five years of learning into five simple lessons that show how the Internet really works.",
@@ -176,14 +216,6 @@
     "sourceIcon": "🌏"
   },
   {
-    "title": "Solar PV for Internet resilience (Part 3): Installing and operating your system",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "Guest Post: Installation is only the beginning of a successful solar PV project. Careful commissioning, ongoing monitoring, and learning how your system behaves are essential to achieving long-term reliability and resilience.",
-    "pubDate": "2026-11-23T22:51:47.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
-  },
-  {
     "title": "Probing DNS at Cloudflare",
     "link": "https://blog.cloudflare.com/20-percent-internet-upgrade/#step-2-testing-and-automated-rollouts",
     "description": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS.",
@@ -198,14 +230,6 @@
     "pubDate": "2026-11-23T09:29:10.000Z",
     "source": "RIPE Labs",
     "sourceIcon": "🌍"
-  },
-  {
-    "title": "The supply chain risk beneath our network services: Maybe it’s us",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "A vulnerability does not have to exist in BGP, DNS, or another application to put those services at risk. Vulnerabilities in the underlying network stack remind operators that dependencies they rarely think about can become part of their attack surface.",
-    "pubDate": "2026-11-23T05:39:14.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
   },
   {
     "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
@@ -280,14 +304,6 @@
     "sourceIcon": "🌎"
   },
   {
-    "title": "Quad9’s withdrawal from France: A canary in the coal mine",
-    "link": "https://quad9.net/news/blog/au-revoir-france/",
-    "description": "Quad9's forced withdrawal from France highlights the dangers of mandating DNS-level blocking. We explore why forcing public resolvers to act as content filters is technically flawed and threatens the open Internet.",
-    "pubDate": "2026-11-17T20:24:27.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
     "title": "Post-Quantum Authentication: Lessons from Prague",
     "link": "http://www.ietf.org/blog/iab-pq-workshop-impressions/",
     "description": "In October, the Internet Architecture Board (IAB) held a two-day workshop in Prague with people who are deploying post-quantum authentication. These are the first impressions from the co-chairs, ahead of the full workshop report.",
@@ -352,28 +368,12 @@
     "sourceIcon": "🌍"
   },
   {
-    "title": "The RIPE Chair Team Reports - Highlights from RIPE 93",
-    "link": "https://labs.ripe.net/author/mirjam_kuhne/the-ripe-chair-team-reports-highlights-from-ripe-93/",
-    "description": "From digital independence and practical AI to inclusion and research, RIPE 93 gave the community plenty to discuss and act on. The RIPE Chair Team shares personal highlights from Sofia and ways to get involved in the work ahead.",
-    "pubDate": "2026-11-04T10:31:43.000Z",
-    "source": "RIPE Labs",
-    "sourceIcon": "🌍"
-  },
-  {
     "title": "Suggested IETF 127 Sessions for Getting Familiar with New Topics",
     "link": "http://www.ietf.org/blog/ietf127-new-topics/",
     "description": "These IETF 127 meeting sessions are likely to include discussions and proposals that are accessible to a broad range of Internet technologists whether they are new to the IETF or long-time participants.",
     "pubDate": "2026-10-30T10:44:00.000Z",
     "source": "IETF",
     "sourceIcon": "📋"
-  },
-  {
-    "title": "SIDN Publishes RSSAC002 Traffic Metrics for .nl",
-    "link": "https://labs.ripe.net/author/giovane_moura/sidn-publishes-rssac002-traffic-metrics-for-nl/",
-    "description": "SIDN Labs has released open DNS traffic data for .nl in the same format used by root server operators. In this guest post, they explain what they’re sharing and how it opens up new comparisons across the DNS.",
-    "pubDate": "2026-10-27T08:41:57.000Z",
-    "source": "RIPE Labs",
-    "sourceIcon": "🌍"
   },
   {
     "title": "ARIN 58 Day 2 Recap",
