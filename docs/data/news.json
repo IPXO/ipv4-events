@@ -1,5 +1,53 @@
 [
   {
+    "title": "Why SPF or DKIM can pass while DMARC fails",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "Guest Post: SPF and DKIM can both pass while DMARC fails because authentication alone is not enough. Here's how to troubleshoot the failure.",
+    "pubDate": "2026-12-03T23:41:22.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "Ajman University Launches AUDNSXplore, a Public DNSSEC Archive",
+    "link": "https://circleid.com/posts/ajman&#45;university&#45;launches&#45;audnsxplore&#45;a&#45;public&#45;dnssec&#45;archive",
+    "description": "Ajman University's free public DNSSEC archive preserves validation histories across gTLD domains, helping operators investigate failures and researchers study deployment trends. Supported by an ICANN grant, AUDNSXplore reports validating more than 259 million domains.",
+    "pubDate": "2026-12-03T21:00:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Another Broken 5G Business Model",
+    "link": "https://circleid.com/posts/another&#45;broken&#45;5g&#45;business&#45;model",
+    "description": "The retreat of cellular carriers from funding indoor neutral host networks reflects the commercial challenges behind 5G's unfulfilled promises and raises questions about the industry's ambitions for 6G.",
+    "pubDate": "2026-12-03T16:51:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "DNS Belgium Chooses Scaleway Over AWS to Reduce Reliance on US Technology",
+    "link": "https://circleid.com/posts/dns&#45;belgium&#45;chooses&#45;scaleway&#45;over&#45;aws&#45;to&#45;reduce&#45;reliance&#45;on&#45;us&#45;technology",
+    "description": "The operator of Belgium’s .be domain will migrate its registration platforms to European cloud infrastructure in 2027, reducing its dependence on US technology providers amid growing concerns over digital sovereignty.",
+    "pubDate": "2026-12-03T16:35:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+    "link": "https://blog.cloudflare.com/introducing-universal-ssl/",
+    "description": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
+    "pubDate": "2026-12-03T12:13:29.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "What the RETN Order Exposes",
+    "link": "https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes/",
+    "description": "On 27 November the US Department of Commerce filed an order that bars RETN (AS9002) from providing transit, peering, exchange access and BGP routing in the US or to US persons from 1 January 2027. I want to look at what follows from it and what it shows about how exposed the rest…",
+    "pubDate": "2026-12-03T09:38:12.000Z",
+    "source": "RIPE Labs",
+    "sourceIcon": "🌍"
+  },
+  {
     "title": "APNIC and NNIX launch RPKI repository mirror and local training environment in China",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "APNIC and NNIX launched a new RPKI repository mirror and demonstrated a locally hosted APNIC Academy training environment in Hangzhou, China. The initiatives aim to improve access to RPKI data and practical technical training for network engineers to deploy IPv6 and RPKI.",
@@ -96,14 +144,6 @@
     "sourceIcon": "🔵"
   },
   {
-    "title": "Your SPF Record Can Break Without Anyone Touching It",
-    "link": "https://circleid.com/posts/your&#45;spf&#45;record&#45;can&#45;break&#45;without&#45;anyone&#45;touching&#45;it",
-    "description": "Changes to third-party email providers’ SPF records can disrupt email authentication without domain owners modifying their DNS. A study of 55,106 mail domains reveals how close many operate to SPF’s ten-lookup limit.",
-    "pubDate": "2026-12-01T15:21:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "GM October 2026: A Look at Voter Turnout",
     "link": "https://labs.ripe.net/author/ilke-ilhan/gm-october-2026-a-look-at-voter-turnout/",
     "description": "A change to the Articles of Association, the cost of renewing our infrastructure and a vote on what to do with the surplus all featured at the October RIPE NCC General Meeting. So what did voter turnout look like?",
@@ -121,7 +161,7 @@
   },
   {
     "title": "Post-quantum cryptography is still safe",
-    "link": "https://github.com/anthropics/formal-math/tree/main/lattices",
+    "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
     "description": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows…",
     "pubDate": "2026-12-01T01:04:14.000Z",
     "source": "Cloudflare",
@@ -134,22 +174,6 @@
     "pubDate": "2026-11-30T18:38:00.000Z",
     "source": "IETF",
     "sourceIcon": "📋"
-  },
-  {
-    "title": "Who Do You Appeal to When an IP Database Relabels Your Network?",
-    "link": "https://circleid.com/posts/who&#45;do&#45;you&#45;appeal&#45;to&#45;when&#45;an&#45;ip&#45;database&#45;relabels&#45;your&#45;network",
-    "description": "Inconsistent IP geolocation and usage classifications can disrupt access to online services and affect IPv4 asset values, highlighting the need for standardized classification criteria, transparent correction procedures and predictable resolution times.",
-    "pubDate": "2026-11-30T15:55:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "What Firewall, Flow and DNS Logs Already Reveal About an Intrusion",
-    "link": "https://circleid.com/posts/what&#45;firewall&#45;flow&#45;and&#45;dns&#45;logs&#45;already&#45;reveal&#45;about&#45;an&#45;intrusion",
-    "description": "Existing firewall, network flow and DNS logs can help detect cyber intrusions. Machine-specific behavioral baselines, accurate device identification and accountable alert management are key to extracting security intelligence from routine network records.",
-    "pubDate": "2026-11-30T15:49:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "Five things I learned in five years of attending APNIC conferences",
@@ -204,14 +228,6 @@
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "How the community is at risk of losing some of the inter-dependencies amongst us, due to their informality and our age.",
     "pubDate": "2026-11-25T01:19:41.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
-  },
-  {
-    "title": "A new APNIC Academy experience is coming on 30 November 2026",
-    "link": "https://blog.apnic.net/category/development/",
-    "description": "On 30 November 2026, APNIC Academy 3.0 will launch with an improved learning experience shaped by learner feedback, making it easier to find training, access resources, and develop skills in core Internet technologies.",
-    "pubDate": "2026-11-24T04:00:00.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
   },
@@ -276,14 +292,6 @@
     "link": "https://developers.cloudflare.com/workers-ai/models/clairic",
     "description": "Clairic graduates from preview, while Clairic-flash joins the repertoire on Workers AI. We’re doing an open-weight release for both extraction models.",
     "pubDate": "2026-11-18T22:00:00.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
-    "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
-    "link": "https://calif.io/java4shell/",
-    "description": "Java4Shell is a critical memory-corruption flaw in OpenJDK's Base64 decoder that can lead to remote code execution. Cloudflare has released six WAF managed rules for paid plans that logs matching requests by default. Patch your Java runtimes now.",
-    "pubDate": "2026-11-18T14:52:10.000Z",
     "source": "Cloudflare",
     "sourceIcon": "☁️"
   },
@@ -356,14 +364,6 @@
     "link": "https://labs.ripe.net/author/armanobosyan/the-internets-new-factories/",
     "description": "AI factories create several traffic systems at once, and power is shaping where they can be built. This article asks what operators can see, what stays private, and who decides how these systems are connected.",
     "pubDate": "2026-11-06T07:24:45.000Z",
-    "source": "RIPE Labs",
-    "sourceIcon": "🌍"
-  },
-  {
-    "title": "Do Registrars Use DNSSEC on Their Own Domains?",
-    "link": "https://labs.ripe.net/author/tobiassattler/do-registrars-use-dnssec-on-their-own-domains/",
-    "description": "Registrars must support DNSSEC for customers, but how many use it themselves? A study of 698 registrar domains finds fewer than one in ten has a DS record, with European registrars ahead of the rest. Tobias Sattler explores the gap and its possible explanations.",
-    "pubDate": "2026-11-05T07:09:04.000Z",
     "source": "RIPE Labs",
     "sourceIcon": "🌍"
   },
