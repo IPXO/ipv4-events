@@ -1,5 +1,61 @@
 [
   {
+    "title": "Phishing Has Moved Below the Registrable Domain, but Abuse Policy Has Not",
+    "link": "https://circleid.com/posts/phishing&#45;has&#45;moved&#45;below&#45;the&#45;registrable&#45;domain&#45;but&#45;abuse&#45;policy&#45;has&#45;not",
+    "description": "An analysis of 29,300 phishing indicators reveals that nearly a third were associated with hosting platforms, highlighting limitations in domain-level abuse measurement and the need for standardized reporting and mitigation practices across hosting providers.",
+    "pubDate": "2026-12-04T23:27:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "ICANN to Refund About $24,000 per Full-Fee New gTLD Application",
+    "link": "https://circleid.com/posts/icann&#45;to&#45;refund&#45;about&#45;24000&#45;per&#45;full&#45;fee&#45;new&#45;gtld&#45;application",
+    "description": "ICANN expects to reduce 2026 new gTLD evaluation costs by 10.6%, with total refunds potentially approaching $38 million. Applicants receiving financial assistance will benefit from proportionate refunds.",
+    "pubDate": "2026-12-04T15:53:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "UK Proposes Ransomware Payment Ban for Public Services and Critical Infrastructure",
+    "link": "https://circleid.com/posts/uk&#45;proposes&#45;ransomware&#45;payment&#45;ban&#45;for&#45;public&#45;services&#45;and&#45;critical&#45;infrastructure",
+    "description": "Proposed UK legislation would prohibit ransom payments by public bodies and critical infrastructure operators, require medium and large businesses to report ransomware incidents within 72 hours and introduce payment notification obligations.",
+    "pubDate": "2026-12-04T15:44:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Chrome Plans to End Trust in P-256 CA Keys in March 2027",
+    "link": "https://circleid.com/posts/chrome&#45;plans&#45;to&#45;end&#45;trust&#45;in&#45;p&#45;256&#45;ca&#45;keys&#45;in&#45;march&#45;2027",
+    "description": "Website operators and certificate authorities face a March 15, 2027, migration deadline as Google Chrome prepares to reject HTTPS certificate chains relying on P-256 CA keys, part of its transition toward post-quantum cryptography.",
+    "pubDate": "2026-12-04T15:38:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Beyond the XCPE Takedown: A Firmware Backdoor’s DNS Trail",
+    "link": "https://circleid.com/posts/beyond&#45;the&#45;xcpe&#45;takedown&#45;a&#45;firmware&#45;backdoors&#45;dns&#45;trail",
+    "description": "Following Google's disruption of the XCPE botnet, DNS and WHOIS analysis uncovered 12 additional malicious artifacts, identified 152 potentially victim-owned IP addresses and revealed early indicators of malicious domain registrations.",
+    "pubDate": "2026-12-04T15:22:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "IETF 127 Highlights",
+    "link": "http://www.ietf.org/blog/ietf127-recap/",
+    "description": "More than 900 onsite participants and more than 900 remote gathered for the IETF 127 meeting 14–20 November 2026 at the Hilton San Francisco Union Square in San Francisco, California, and online, hosted by Verisign. The week included the IETF Hackathon and Code Sprint, five Birds…",
+    "pubDate": "2026-12-04T15:09:00.000Z",
+    "source": "IETF",
+    "sourceIcon": "📋"
+  },
+  {
+    "title": "Grant Report: Expanding the IPv6 Test Pod Project",
+    "link": "https://www.arin.net/blog/2026/12/04/2025-grant-report-Internet2/",
+    "description": "Internet2 received a 2025 ARIN Community Grant to put more IPv6 Test Pods into the hands of engineers and developers. James Harr reports on 86 new pods, the software improvements they helped drive, and what operators are learning about running IPv6-only and IPv6-mostly networks.",
+    "pubDate": "2026-12-04T13:00:00.000Z",
+    "source": "ARIN",
+    "sourceIcon": "🌎"
+  },
+  {
     "title": "Why SPF or DKIM can pass while DMARC fails",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "Guest Post: SPF and DKIM can both pass while DMARC fails because authentication alone is not enough. Here's how to troubleshoot the failure.",
@@ -72,30 +128,6 @@
     "sourceIcon": "🔵"
   },
   {
-    "title": "Africa&#8217;s Digital Sovereignty: When Experts Follow Headlines Instead of Research",
-    "link": "https://circleid.com/posts/africas&#45;digital&#45;sovereignty&#45;when&#45;experts&#45;follow&#45;headlines&#45;instead&#45;of&#45;research",
-    "description": "Africa's pursuit of digital sovereignty requires rigorous research into infrastructure ownership, technological dependencies and institutional capacity, moving beyond geopolitical narratives toward evidence-based policies that serve the continent's development priorities.",
-    "pubDate": "2026-12-02T20:11:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Known Expands Advisory Council to Advance DNS-Based AI Agent Identity",
-    "link": "https://circleid.com/posts/known&#45;expands&#45;advisory&#45;council&#45;to&#45;advance&#45;dns&#45;based&#45;ai&#45;agent&#45;identity",
-    "description": "Known has appointed four advisors to broaden adoption of an open, DNS-based identity framework designed to establish accountability for autonomous AI agents operating across organizational and platform boundaries.",
-    "pubDate": "2026-12-02T19:33:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "How Microsoft&#8217;s Exchange Outage Cascaded Across the Globe",
-    "link": "https://circleid.com/posts/how&#45;microsofts&#45;exchange&#45;outage&#45;cascaded&#45;across&#45;the&#45;globe",
-    "description": "Kentik traffic data reveals how Microsoft's November Exchange Online outage spread across global infrastructure, with automated failover overloading functioning servers and repeated client connection attempts complicating recovery.",
-    "pubDate": "2026-12-02T15:46:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "Varlock is joining Cloudflare",
     "link": "https://varlock.dev",
     "description": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
@@ -126,22 +158,6 @@
     "pubDate": "2026-12-02T05:44:38.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
-  },
-  {
-    "title": "From Hitting Connect to Getting Fake AI Ads: DNS Deep Dive",
-    "link": "https://circleid.com/posts/from&#45;hitting&#45;connect&#45;to&#45;getting&#45;fake&#45;ai&#45;ads&#45;dns&#45;deep&#45;dive",
-    "description": "A DNS investigation into a phishing campaign impersonating major AI brands uncovered 128 email-connected domains, 21 malicious IP addresses and evidence suggesting that 44 domains were registered with malicious intent.",
-    "pubDate": "2026-12-01T19:05:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Squarespace Acquires .space Top-Level Domain From Radix",
-    "link": "https://circleid.com/posts/squarespace&#45;acquires&#45;.space&#45;top&#45;level&#45;domain&#45;from&#45;radix",
-    "description": "Squarespace has acquired .space from Radix, expanding into registry ownership as it pursues 15 additional top-level domains through ICANN's 2026 application round. Tucows will remain the backend registry provider.",
-    "pubDate": "2026-12-01T15:41:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "GM October 2026: A Look at Voter Turnout",
@@ -432,14 +448,6 @@
     "sourceIcon": "🌎"
   },
   {
-    "title": "Get Ready for ARIN Elections",
-    "link": "https://www.arin.net/blog/2026/10/01/get-ready-for-arin-elections-26/",
-    "description": "The 2026 ARIN Elections are approaching, making this a good time to review the process and the participation opportunities available to you and your organization. Here’s a step-by-step guide to help you prepare to cast your vote this fall.",
-    "pubDate": "2026-10-01T13:00:00.000Z",
-    "source": "ARIN",
-    "sourceIcon": "🌎"
-  },
-  {
     "title": "New features for RFC-Editor.org",
     "link": "http://www.ietf.org/blog/rfc-editororg-update-202609/",
     "description": "New features implemented on RFC-Editor.org aim to make the site more useful and engaging for RFC consumers.",
@@ -470,13 +478,5 @@
     "pubDate": "2026-09-03T10:00:00.000Z",
     "source": "The Register",
     "sourceIcon": "📰"
-  },
-  {
-    "title": "IETF 126 Highlights",
-    "link": "http://www.ietf.org/blog/ietf126-recap/",
-    "description": "The IETF 126 meeting was held 18–24 July 2026 at the Hilton Vienna Park in Vienna, Austria, and online, hosted by Cisco. The week included the IETF Hackathon and Code Sprint, the New Participants' Program, five Birds-of-a-Feather (BoF) sessions, and more than 100 working group an…",
-    "pubDate": "2026-09-01T22:48:00.000Z",
-    "source": "IETF",
-    "sourceIcon": "📋"
   }
 ]
