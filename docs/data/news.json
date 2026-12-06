@@ -1,5 +1,21 @@
 [
   {
+    "title": "Anthropic and OpenAI Report Cryptographic Weaknesses Found During AI Model Testing",
+    "link": "https://circleid.com/posts/anthropic&#45;and&#45;openai&#45;report&#45;cryptographic&#45;weaknesses&#45;found&#45;during&#45;ai&#45;model&#45;testing",
+    "description": "Anthropic and OpenAI are accelerating their transition to post-quantum cryptography after independently discovering mathematical weaknesses in existing cryptographic methods. The affected algorithms remain undisclosed, but the companies say NIST's post-quantum standards are unaff…",
+    "pubDate": "2026-12-05T22:22:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "FBI Calls for Faster Cyber Defenses as AI Accelerates Attacks",
+    "link": "https://circleid.com/posts/fbi&#45;calls&#45;for&#45;faster&#45;cyber&#45;defenses&#45;as&#45;ai&#45;accelerates&#45;attacks",
+    "description": "The FBI warns that malicious actors are automating cyberattacks worldwide, urging organizations to strengthen defenses around Internet-facing systems, accelerate incident response and reassess how they prioritize security vulnerabilities.",
+    "pubDate": "2026-12-05T16:29:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
     "title": "Phishing Has Moved Below the Registrable Domain, but Abuse Policy Has Not",
     "link": "https://circleid.com/posts/phishing&#45;has&#45;moved&#45;below&#45;the&#45;registrable&#45;domain&#45;but&#45;abuse&#45;policy&#45;has&#45;not",
     "description": "An analysis of 29,300 phishing indicators reveals that nearly a third were associated with hosting platforms, highlighting limitations in domain-level abuse measurement and the need for standardized reporting and mitigation practices across hosting providers.",
@@ -110,22 +126,6 @@
     "pubDate": "2026-12-03T01:46:40.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
-  },
-  {
-    "title": "Germany Authorizes Cybersecurity Agency to Order DNS Changes at Registry Level",
-    "link": "https://circleid.com/posts/germany&#45;authorizes&#45;cybersecurity&#45;agency&#45;to&#45;order&#45;dns&#45;changes&#45;at&#45;registry&#45;level",
-    "description": "Germany's cybersecurity agency can direct top-level domain registries to modify nameserver records and redirect DNS queries to counter significant security threats, with orders remaining enforceable during legal challenges.",
-    "pubDate": "2026-12-02T23:52:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Canada Confirms Government Systems Breached in Suspected AI-Assisted Cyberattack",
-    "link": "https://circleid.com/posts/canada&#45;confirms&#45;government&#45;systems&#45;breached&#45;in&#45;suspected&#45;ai&#45;assisted&#45;cyberattack",
-    "description": "Canada warns of potential disruptions to government websites and online services as authorities address security vulnerabilities following a suspected AI-assisted cyberattack, with similar incidents reported in the UK and European Commission.",
-    "pubDate": "2026-12-02T20:17:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "Varlock is joining Cloudflare",
