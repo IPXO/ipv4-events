@@ -1,5 +1,29 @@
 [
   {
+    "title": "What would it really mean if RSA and ECC were &#8216;broken&#8217;",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "RSA underpins the security of the modern Internet and a lot of non-Internet technology systems. What happens if it breaks?",
+    "pubDate": "2026-12-07T05:00:00.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "APNIC EC appoints Bertrand Cherrier to NRO NC and Seluvaia Kauvaka to IANA RC",
+    "link": "https://blog.apnic.net/category/community/",
+    "description": "The APNIC Executive Council has appointed Bertrand Cherrier to the NRO NC for 2027 and Seluvaia Kauvaka to the IANA RC for 2027–2028. Both will represent the APNIC region in their respective roles.",
+    "pubDate": "2026-12-07T01:44:17.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "What the NSA’s New Cryptographic Advisory Means for Internet Security",
+    "link": "https://circleid.com/posts/nsa&#45;cryptographic&#45;advisory&#45;internet&#45;security",
+    "description": "The NSA's latest cryptographic advisory raises questions about the security of existing encryption algorithms, the potential impact of AI-driven mathematical discoveries and the urgency of transitioning to post-quantum cryptography.",
+    "pubDate": "2026-12-06T13:06:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
     "title": "Anthropic and OpenAI Report Cryptographic Weaknesses Found During AI Model Testing",
     "link": "https://circleid.com/posts/anthropic&#45;and&#45;openai&#45;report&#45;cryptographic&#45;weaknesses&#45;found&#45;during&#45;ai&#45;model&#45;testing",
     "description": "Anthropic and OpenAI are accelerating their transition to post-quantum cryptography after independently discovering mathematical weaknesses in existing cryptographic methods. The affected algorithms remain undisclosed, but the companies say NIST's post-quantum standards are unaff…",
@@ -92,14 +116,6 @@
     "link": "https://circleid.com/posts/another&#45;broken&#45;5g&#45;business&#45;model",
     "description": "The retreat of cellular carriers from funding indoor neutral host networks reflects the commercial challenges behind 5G's unfulfilled promises and raises questions about the industry's ambitions for 6G.",
     "pubDate": "2026-12-03T16:51:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "DNS Belgium Chooses Scaleway Over AWS to Reduce Reliance on US Technology",
-    "link": "https://circleid.com/posts/dns&#45;belgium&#45;chooses&#45;scaleway&#45;over&#45;aws&#45;to&#45;reduce&#45;reliance&#45;on&#45;us&#45;technology",
-    "description": "The operator of Belgium’s .be domain will migrate its registration platforms to European cloud infrastructure in 2027, reducing its dependence on US technology providers amid growing concerns over digital sovereignty.",
-    "pubDate": "2026-12-03T16:35:00.000Z",
     "source": "CircleID",
     "sourceIcon": "🔵"
   },
@@ -230,22 +246,6 @@
     "pubDate": "2026-11-25T14:00:00.000Z",
     "source": "Cloudflare",
     "sourceIcon": "☁️"
-  },
-  {
-    "title": "The model inside the server: Network design for inference on a few GPU nodes",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "Small AI inference deployments do not necessarily need the expensive network architecture of a large training cluster. When a model fits within each GPU server, existing data centre networks can often handle the workload with careful attention to uplinks, reverse proxies, model t…",
-    "pubDate": "2026-11-25T06:11:44.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
-  },
-  {
-    "title": "For want of a nail: Supply chain dynamics for techies",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "How the community is at risk of losing some of the inter-dependencies amongst us, due to their informality and our age.",
-    "pubDate": "2026-11-25T01:19:41.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
   },
   {
     "title": "Probing DNS at Cloudflare",
