@@ -1,5 +1,53 @@
 [
   {
+    "title": "AI, Cryptography and the Future of Internet Security",
+    "link": "https://circleid.com/posts/ai&#45;cryptography&#45;and&#45;the&#45;future&#45;of&#45;internet&#45;security",
+    "description": "Recent AI-assisted discoveries of cryptographic weaknesses highlight the growing gap between mathematical advances and infrastructure upgrades, underscoring the need for accelerated post-quantum migration, cryptographic agility, and international cooperation.",
+    "pubDate": "2026-12-08T00:10:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Network Time at IETF 127",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "Some Network Time Protocol (NTP) highlights from IETF 127, ranging from bootstrapping problems and the last call for NTPv5, to the 2036 rollover and time in deep space.",
+    "pubDate": "2026-12-07T23:56:14.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "A Free For-Sale Sign in DNS: What RFC 10023 Means for Domain Investors",
+    "link": "https://circleid.com/posts/a&#45;free&#45;for&#45;sale&#45;sign&#45;in&#45;dns&#45;what&#45;rfc&#45;10023&#45;means&#45;for&#45;domain&#45;investors",
+    "description": "RFC 10023 enables domain owners to signal their willingness to sell through DNS records without listing fees, offering potential opportunities for buyer discovery while raising questions about pricing, negotiation leverage and privacy.",
+    "pubDate": "2026-12-07T22:41:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "An Expired DMARC Reporting Domain Exposed the Security Telemetry of 80 Organizations",
+    "link": "https://circleid.com/posts/an&#45;expired&#45;dmarc&#45;reporting&#45;domain&#45;exposed&#45;the&#45;security&#45;telemetry&#45;of&#45;80&#45;organizations",
+    "description": "A Dutch IT provider's expired domain left 80 organizations' DMARC reports exposed. Researchers who registered the domain received data covering 41,149 email messages in one month, revealing security and privacy risks associated with overlooked DNS records.",
+    "pubDate": "2026-12-07T16:35:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "GDTC 2026 Unveils Agenda: Let&#8217;s Build AI Infrastructure Together",
+    "link": "https://circleid.com/posts/full&#45;agenda&#45;unveiled&#45;gdtc&#45;2026&#45;on&#45;december&#45;9&#45;lets&#45;build&#45;ai&#45;infrastructure&#45;together",
+    "description": "The 2026 Global Data and AI Technology Conference in Beijing will bring together international technology leaders to examine AI infrastructure, trusted data spaces, computing networks, IPv6 deployment and emerging Internet architectures.",
+    "pubDate": "2026-12-07T15:53:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Introducing Registry Check: A Simpler Way to Keep Registry Information Accurate",
+    "link": "https://labs.ripe.net/author/smahena-amakran/introducing-registry-check-a-simpler-way-to-keep-registry-information-accurate/",
+    "description": "Registry Check, now available in the LIR Portal, lets invited RIPE NCC members review and confirm their details in their own time. The goal: less time arranging checks, an easier process for members, and a RIPE Registry that stays accurate and up to date.",
+    "pubDate": "2026-12-07T13:49:10.000Z",
+    "source": "RIPE Labs",
+    "sourceIcon": "🌍"
+  },
+  {
     "title": "What would it really mean if RSA and ECC were &#8216;broken&#8217;",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "RSA underpins the security of the modern Internet and a lot of non-Internet technology systems. What happens if it breaks?",
@@ -64,22 +112,6 @@
     "sourceIcon": "🔵"
   },
   {
-    "title": "Chrome Plans to End Trust in P-256 CA Keys in March 2027",
-    "link": "https://circleid.com/posts/chrome&#45;plans&#45;to&#45;end&#45;trust&#45;in&#45;p&#45;256&#45;ca&#45;keys&#45;in&#45;march&#45;2027",
-    "description": "Website operators and certificate authorities face a March 15, 2027, migration deadline as Google Chrome prepares to reject HTTPS certificate chains relying on P-256 CA keys, part of its transition toward post-quantum cryptography.",
-    "pubDate": "2026-12-04T15:38:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Beyond the XCPE Takedown: A Firmware Backdoor’s DNS Trail",
-    "link": "https://circleid.com/posts/beyond&#45;the&#45;xcpe&#45;takedown&#45;a&#45;firmware&#45;backdoors&#45;dns&#45;trail",
-    "description": "Following Google's disruption of the XCPE botnet, DNS and WHOIS analysis uncovered 12 additional malicious artifacts, identified 152 potentially victim-owned IP addresses and revealed early indicators of malicious domain registrations.",
-    "pubDate": "2026-12-04T15:22:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "IETF 127 Highlights",
     "link": "http://www.ietf.org/blog/ietf127-recap/",
     "description": "More than 900 onsite participants and more than 900 remote gathered for the IETF 127 meeting 14–20 November 2026 at the Hilton San Francisco Union Square in San Francisco, California, and online, hosted by Verisign. The week included the IETF Hackathon and Code Sprint, five Birds…",
@@ -102,22 +134,6 @@
     "pubDate": "2026-12-03T23:41:22.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
-  },
-  {
-    "title": "Ajman University Launches AUDNSXplore, a Public DNSSEC Archive",
-    "link": "https://circleid.com/posts/ajman&#45;university&#45;launches&#45;audnsxplore&#45;a&#45;public&#45;dnssec&#45;archive",
-    "description": "Ajman University's free public DNSSEC archive preserves validation histories across gTLD domains, helping operators investigate failures and researchers study deployment trends. Supported by an ICANN grant, AUDNSXplore reports validating more than 259 million domains.",
-    "pubDate": "2026-12-03T21:00:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Another Broken 5G Business Model",
-    "link": "https://circleid.com/posts/another&#45;broken&#45;5g&#45;business&#45;model",
-    "description": "The retreat of cellular carriers from funding indoor neutral host networks reflects the commercial challenges behind 5G's unfulfilled promises and raises questions about the industry's ambitions for 6G.",
-    "pubDate": "2026-12-03T16:51:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
@@ -228,14 +244,6 @@
     "link": "https://blog.apnic.net/category/community/",
     "description": "The 2027 APNIC Activity Plan is now available.",
     "pubDate": "2026-11-26T06:38:59.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
-  },
-  {
-    "title": "[Podcast] The APNIC Honeynet in 2026",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "APNIC Senior Internet Security Specialist Adli Wahid returns to PING to discuss what the APNIC Honeynet is seeing in 2026 and how this data contributes to APNIC’s threat intelligence.",
-    "pubDate": "2026-11-25T23:41:04.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
   },
@@ -372,14 +380,6 @@
     "link": "https://labs.ripe.net/author/ritesh-mukherjee/your-router-trusts-its-validator-but-whos-watching-the-validator/",
     "description": "ROV turned your validator into a forwarding policy source. The registries have strengthened their side of the RPKI, but the chain from repository to router runs on your infrastructure. When that chain breaks, it often breaks silently.",
     "pubDate": "2026-11-09T10:59:54.000Z",
-    "source": "RIPE Labs",
-    "sourceIcon": "🌍"
-  },
-  {
-    "title": "The Internet's New Factories",
-    "link": "https://labs.ripe.net/author/armanobosyan/the-internets-new-factories/",
-    "description": "AI factories create several traffic systems at once, and power is shaping where they can be built. This article asks what operators can see, what stays private, and who decides how these systems are connected.",
-    "pubDate": "2026-11-06T07:24:45.000Z",
     "source": "RIPE Labs",
     "sourceIcon": "🌍"
   },
