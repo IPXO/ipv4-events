@@ -1,5 +1,53 @@
 [
   {
+    "title": "What South Korea&#8217;s PQC pilots could teach Asia Pacific operators about QUIC",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "Guest Post: South Korea is testing post-quantum cryptography on live infrastructure, offering valuable lessons for network operators across the Asia Pacific region. For QUIC deployments, larger post-quantum handshakes could expose problems with load balancers, firewalls, and HTTP…",
+    "pubDate": "2026-12-09T03:34:01.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "In the AI Boom, an Open .ai Isn&#8217;t an Open Name",
+    "link": "https://circleid.com/posts/in&#45;the&#45;ai&#45;boom&#45;an&#45;open&#45;.ai&#45;isnt&#45;an&#45;open&#45;name",
+    "description": "As AI fuels growth in US trademark filings, domain registration data suggests that an available .ai may conceal potential trademark conflicts, particularly when the corresponding .com is already registered.",
+    "pubDate": "2026-12-08T20:37:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "IP Addresses Are the Quiet Part of the AI Economy: What Changes in 2027",
+    "link": "https://circleid.com/posts/ip&#45;addresses&#45;are&#45;the&#45;quiet&#45;part&#45;of&#45;the&#45;ai&#45;economy&#45;heres&#45;what&#45;changes&#45;in&#45;2027",
+    "description": "The AI infrastructure boom could reshape IPv4 markets in 2027, with shifting demand for leased addresses, greater scrutiny of asset value, regional allocation constraints and growing emphasis on IP reputation and automation.",
+    "pubDate": "2026-12-08T19:30:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Making sites using Cloudflare easier to find",
+    "link": "https://blog.cloudflare.com/cloudflare-openai-discovery-agentic-web/",
+    "description": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+    "pubDate": "2026-12-08T19:06:08.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "What I Learned as an ARIN Fellow",
+    "link": "https://www.arin.net/blog/2026/12/08/fellowship-experience-venkatesh-vlnp/",
+    "description": "See how, thanks to the ARIN Fellowship Program, one network engineer went from simply working within Internet number resource policy to becoming an active participant in how it is shaped.",
+    "pubDate": "2026-12-08T14:30:00.000Z",
+    "source": "ARIN",
+    "sourceIcon": "🌎"
+  },
+  {
+    "title": "Dangling DNS in DMARC: An Expired Reporting Endpoint for 80 Dutch Organisations",
+    "link": "https://labs.ripe.net/author/alex-shakhov/dangling-dns-in-dmarc-an-expired-reporting-endpoint-for-80-dutch-organisations/",
+    "description": "While scanning Dutch domains, we found 80 DMARC records pointing to the same reporting address on an expired domain. We registered the domain and began receiving reports. Here’s what they revealed.",
+    "pubDate": "2026-12-08T11:11:02.000Z",
+    "source": "RIPE Labs",
+    "sourceIcon": "🌍"
+  },
+  {
     "title": "AI, Cryptography and the Future of Internet Security",
     "link": "https://circleid.com/posts/ai&#45;cryptography&#45;and&#45;the&#45;future&#45;of&#45;internet&#45;security",
     "description": "Recent AI-assisted discoveries of cryptographic weaknesses highlight the growing gap between mathematical advances and infrastructure upgrades, underscoring the need for accelerated post-quantum migration, cryptographic agility, and international cooperation.",
@@ -92,22 +140,6 @@
     "link": "https://circleid.com/posts/phishing&#45;has&#45;moved&#45;below&#45;the&#45;registrable&#45;domain&#45;but&#45;abuse&#45;policy&#45;has&#45;not",
     "description": "An analysis of 29,300 phishing indicators reveals that nearly a third were associated with hosting platforms, highlighting limitations in domain-level abuse measurement and the need for standardized reporting and mitigation practices across hosting providers.",
     "pubDate": "2026-12-04T23:27:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "ICANN to Refund About $24,000 per Full-Fee New gTLD Application",
-    "link": "https://circleid.com/posts/icann&#45;to&#45;refund&#45;about&#45;24000&#45;per&#45;full&#45;fee&#45;new&#45;gtld&#45;application",
-    "description": "ICANN expects to reduce 2026 new gTLD evaluation costs by 10.6%, with total refunds potentially approaching $38 million. Applicants receiving financial assistance will benefit from proportionate refunds.",
-    "pubDate": "2026-12-04T15:53:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "UK Proposes Ransomware Payment Ban for Public Services and Critical Infrastructure",
-    "link": "https://circleid.com/posts/uk&#45;proposes&#45;ransomware&#45;payment&#45;ban&#45;for&#45;public&#45;services&#45;and&#45;critical&#45;infrastructure",
-    "description": "Proposed UK legislation would prohibit ransom payments by public bodies and critical infrastructure operators, require medium and large businesses to report ransomware incidents within 72 hours and introduce payment notification obligations.",
-    "pubDate": "2026-12-04T15:44:00.000Z",
     "source": "CircleID",
     "sourceIcon": "🔵"
   },
@@ -240,14 +272,6 @@
     "sourceIcon": "🌏"
   },
   {
-    "title": "2027 Activity Plan published",
-    "link": "https://blog.apnic.net/category/community/",
-    "description": "The 2027 APNIC Activity Plan is now available.",
-    "pubDate": "2026-11-26T06:38:59.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
-  },
-  {
     "title": "Introducing Search for Agents",
     "link": "https://developers.cloudflare.com/ai-search/",
     "description": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
@@ -312,14 +336,6 @@
     "sourceIcon": "🌍"
   },
   {
-    "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
-    "link": "https://developers.cloudflare.com/workers-ai/models/clairic",
-    "description": "Clairic graduates from preview, while Clairic-flash joins the repertoire on Workers AI. We’re doing an open-weight release for both extraction models.",
-    "pubDate": "2026-11-18T22:00:00.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
     "title": "Who’s Delivering GTA 6? A RIPE Atlas Measurement Story",
     "link": "https://labs.ripe.net/author/emileaben/whos-delivering-gta-6-a-ripe-atlas-measurement-story/",
     "description": "How do you deliver a 200 GB game to millions of players? As GTA 6 pre-loads got underway last week, we turned to RIPE Atlas to examine how DNS and content delivery networks help PlayStation and Xbox share the load.",
@@ -376,14 +392,6 @@
     "sourceIcon": "📋"
   },
   {
-    "title": "Your Router Trusts Its Validator. But Who's Watching the Validator?",
-    "link": "https://labs.ripe.net/author/ritesh-mukherjee/your-router-trusts-its-validator-but-whos-watching-the-validator/",
-    "description": "ROV turned your validator into a forwarding policy source. The registries have strengthened their side of the RPKI, but the chain from repository to router runs on your infrastructure. When that chain breaks, it often breaks silently.",
-    "pubDate": "2026-11-09T10:59:54.000Z",
-    "source": "RIPE Labs",
-    "sourceIcon": "🌍"
-  },
-  {
     "title": "Suggested IETF 127 Sessions for Getting Familiar with New Topics",
     "link": "http://www.ietf.org/blog/ietf127-new-topics/",
     "description": "These IETF 127 meeting sessions are likely to include discussions and proposals that are accessible to a broad range of Internet technologists whether they are new to the IETF or long-time participants.",
@@ -436,14 +444,6 @@
     "link": "https://www.arin.net/blog/2026/10/07/arin-58-policies/",
     "description": "Prepare for the upcoming meeting with this look at the Draft Policies on the agenda at ARIN 58, taking place 22-23 October in Miami, Florida, and online.",
     "pubDate": "2026-10-07T13:00:00.000Z",
-    "source": "ARIN",
-    "sourceIcon": "🌎"
-  },
-  {
-    "title": "How to Propose and Read Draft Policy at ARIN",
-    "link": "https://www.arin.net/blog/2026/10/05/how-to-propose-and-read-draft-policy-at-arin/",
-    "description": "Anyone can help shape the policies that govern Internet number resources in the ARIN region. Here’s how to submit a policy proposal, read a Draft Policy page, and make your voice heard at our next Public Policy and Members Meeting.",
-    "pubDate": "2026-10-05T13:00:00.000Z",
     "source": "ARIN",
     "sourceIcon": "🌎"
   },
