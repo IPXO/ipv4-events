@@ -1,5 +1,61 @@
 [
   {
+    "title": "[Podcast] Rolling the root key: What happened",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "Geoff Huston discusses what actually happened in the October KSK roll, as seen by the APNIC Labs measurement system.",
+    "pubDate": "2026-12-10T05:36:24.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+    "link": "https://github.com/cloudflare/security-audit-skill",
+    "description": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
+    "pubDate": "2026-12-09T20:27:24.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "Brand Registry Group Warns of Consumer Confusion Over .brand Applications",
+    "link": "https://circleid.com/posts/brand&#45;registry&#45;group&#45;warns&#45;of&#45;consumer&#45;confusion&#45;over&#45;.brand&#45;applications",
+    "description": "The Brand Registry Group has urged ICANN to examine whether delegating .brand as a generic top-level domain could create consumer confusion, facilitate impersonation and weaken trust in brand-associated domain names.",
+    "pubDate": "2026-12-09T15:56:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "AI Agents Can Already Buy Domains, but Who Sets the Rules?",
+    "link": "https://circleid.com/posts/ai&#45;agents&#45;can&#45;already&#45;buy&#45;domains&#45;but&#45;who&#45;sets&#45;the&#45;rules",
+    "description": "As AI agents gain the ability to register and manage domain names, registrars face a new challenge: developing common standards for permissions, operational safeguards, accountability and verifiable chains of authorization.",
+    "pubDate": "2026-12-09T15:33:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Engineering for Continuity in RPKI Certification",
+    "link": "https://labs.ripe.net/author/job/engineering-for-continuity-in-rpki-certification/",
+    "description": "On 18 November 2026 the RIPE NCC published a renewed RPKI Trust Anchor certificate before the start of its usability period. Some validators fell back to a previously fetched, still-valid certificate. Others rejected the entire RIPE NCC RPKI hierarchy. We describe what happened a…",
+    "pubDate": "2026-12-09T14:00:37.000Z",
+    "source": "RIPE Labs",
+    "sourceIcon": "🌍"
+  },
+  {
+    "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+    "link": "https://blog.cloudflare.com/the-rum-diaries-enabling-web-analytics-by-default#what-does-privacy-first-mean",
+    "description": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
+    "pubDate": "2026-12-09T14:00:00.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+    "link": "https://freedomhouse.org/",
+    "description": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
+    "pubDate": "2026-12-09T14:00:00.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
     "title": "What South Korea&#8217;s PQC pilots could teach Asia Pacific operators about QUIC",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "Guest Post: South Korea is testing post-quantum cryptography on live infrastructure, offering valuable lessons for network operators across the Asia Pacific region. For QUIC deployments, larger post-quantum handshakes could expose problems with load balancers, firewalls, and HTTP…",
@@ -128,22 +184,6 @@
     "sourceIcon": "🔵"
   },
   {
-    "title": "FBI Calls for Faster Cyber Defenses as AI Accelerates Attacks",
-    "link": "https://circleid.com/posts/fbi&#45;calls&#45;for&#45;faster&#45;cyber&#45;defenses&#45;as&#45;ai&#45;accelerates&#45;attacks",
-    "description": "The FBI warns that malicious actors are automating cyberattacks worldwide, urging organizations to strengthen defenses around Internet-facing systems, accelerate incident response and reassess how they prioritize security vulnerabilities.",
-    "pubDate": "2026-12-05T16:29:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Phishing Has Moved Below the Registrable Domain, but Abuse Policy Has Not",
-    "link": "https://circleid.com/posts/phishing&#45;has&#45;moved&#45;below&#45;the&#45;registrable&#45;domain&#45;but&#45;abuse&#45;policy&#45;has&#45;not",
-    "description": "An analysis of 29,300 phishing indicators reveals that nearly a third were associated with hosting platforms, highlighting limitations in domain-level abuse measurement and the need for standardized reporting and mitigation practices across hosting providers.",
-    "pubDate": "2026-12-04T23:27:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "IETF 127 Highlights",
     "link": "http://www.ietf.org/blog/ietf127-recap/",
     "description": "More than 900 onsite participants and more than 900 remote gathered for the IETF 127 meeting 14–20 November 2026 at the Hilton San Francisco Union Square in San Francisco, California, and online, hosted by Verisign. The week included the IETF Hackathon and Code Sprint, five Birds…",
@@ -264,14 +304,6 @@
     "sourceIcon": "🌏"
   },
   {
-    "title": "DNS topics at IETF 127",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "DNS highlights from IETF 127, ranging from a reserved private-use domain and post-quantum DNSSEC, to proposals to stop answering RRSIG and ANY queries and to revive resolverless DNS.",
-    "pubDate": "2026-11-26T07:03:21.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
-  },
-  {
     "title": "Introducing Search for Agents",
     "link": "https://developers.cloudflare.com/ai-search/",
     "description": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
@@ -300,30 +332,6 @@
     "link": "https://github.com/ruby/ruby/security/advisories/GHSA-34m4-m9fh-gqp5",
     "description": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap.",
     "pubDate": "2026-11-20T20:24:38.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
-    "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-    "link": "https://depthfirst.com/research/phpaftershell",
-    "description": "phpAfterShell is a critical flaw in PHP's default session handler that can lead to code execution. Cloudflare WAF blocks it for all customers, including Free plans, and adds new rules for other PHP flaws fixed in the same release.",
-    "pubDate": "2026-11-20T20:00:45.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
-    "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
-    "link": "https://en.wikipedia.org/wiki/Address_space_layout_randomization",
-    "description": "Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare's proxy are shielded from the most serious of these bugs.",
-    "pubDate": "2026-11-20T01:58:29.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
-    "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
-    "link": "https://blog.cloudflare.com/helping-protect-the-2025-moldova-elections/",
-    "description": "On November 3, 2026 U.S. voters headed to the polls. Here’s what Cloudflare data across more than 1,400 protected sites tells us about Election Day Internet traffic and cyberattacks.",
-    "pubDate": "2026-11-19T14:00:00.000Z",
     "source": "Cloudflare",
     "sourceIcon": "☁️"
   },
@@ -374,14 +382,6 @@
     "pubDate": "2026-11-11T15:35:00.000Z",
     "source": "IETF",
     "sourceIcon": "📋"
-  },
-  {
-    "title": "The Machine Majority: What Bot Traffic Looks Like from Central Asia",
-    "link": "https://labs.ripe.net/author/saber-mesgari/the-machine-majority-what-bot-traffic-looks-like-from-central-asia/",
-    "description": "Most web pages are now fetched by machines rather than people, at least on the networks we can measure. I pulled data for thirteen countries across Central Asia and the Caucasus to see what that looks like from our corner of the world, and what it means for those of us who run ne…",
-    "pubDate": "2026-11-10T07:24:17.000Z",
-    "source": "RIPE Labs",
-    "sourceIcon": "🌍"
   },
   {
     "title": "IETF Administration LLC 2027 Draft Budget",
