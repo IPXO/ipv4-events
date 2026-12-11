@@ -1,5 +1,53 @@
 [
   {
+    "title": "Almost 30 years since Tonga&#8217;s first ping",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "In January 1997, Tonga sent its first successful ping over a newly commissioned 64kbps VSAT link. Eric Gullicshen recalls the deployment and the networking landscape that surrounded this milestone in Tonga’s Internet history.",
+    "pubDate": "2026-12-11T03:15:13.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "What 152 String Replacements Reveal About the 2026 gTLD Contention Sets",
+    "link": "https://circleid.com/posts/152&#45;applications&#45;switched&#45;strings&#45;what&#45;that&#45;says&#45;about&#45;the&#45;2026&#45;contention&#45;sets",
+    "description": "ICANN's string replacement period reduced the number of applications in contention from 891 to 705, reshaping the competitive landscape of the 2026 new gTLD round while leaving significant uncertainty over future auctions and valuations.",
+    "pubDate": "2026-12-10T17:53:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Cloudflare to Withdraw 1.1.1.1 DNS Resolver From Belgium Over Court-Ordered Blocking",
+    "link": "https://circleid.com/posts/cloudflare&#45;to&#45;withdraw&#45;1.1.1.1&#45;dns&#45;resolver&#45;from&#45;belgium&#45;over&#45;court&#45;ordered&#45;blocking",
+    "description": "Facing daily penalties of €100,000 over court-ordered DNS blocking, Cloudflare will discontinue its public resolver in Belgium on January 2, raising concerns about potential disruptions to critical infrastructure and connected devices.",
+    "pubDate": "2026-12-10T15:37:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "What we learned from scaling Git to 40 million repos in 3 months",
+    "link": "https://developers.cloudflare.com/artifacts/",
+    "description": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
+    "pubDate": "2026-12-10T14:02:57.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+    "link": "https://blog.cloudflare.com/cloudflare-acquires-kivera",
+    "description": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
+    "pubDate": "2026-12-10T14:00:00.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+    "link": "https://one.one.one.one/",
+    "description": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Inter…",
+    "pubDate": "2026-12-10T10:00:00.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
     "title": "[Podcast] Rolling the root key: What happened",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "Geoff Huston discusses what actually happened in the October KSK roll, as seen by the APNIC Labs measurement system.",
@@ -168,22 +216,6 @@
     "sourceIcon": "🌏"
   },
   {
-    "title": "What the NSA’s New Cryptographic Advisory Means for Internet Security",
-    "link": "https://circleid.com/posts/nsa&#45;cryptographic&#45;advisory&#45;internet&#45;security",
-    "description": "The NSA's latest cryptographic advisory raises questions about the security of existing encryption algorithms, the potential impact of AI-driven mathematical discoveries and the urgency of transitioning to post-quantum cryptography.",
-    "pubDate": "2026-12-06T13:06:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Anthropic and OpenAI Report Cryptographic Weaknesses Found During AI Model Testing",
-    "link": "https://circleid.com/posts/anthropic&#45;and&#45;openai&#45;report&#45;cryptographic&#45;weaknesses&#45;found&#45;during&#45;ai&#45;model&#45;testing",
-    "description": "Anthropic and OpenAI are accelerating their transition to post-quantum cryptography after independently discovering mathematical weaknesses in existing cryptographic methods. The affected algorithms remain undisclosed, but the companies say NIST's post-quantum standards are unaff…",
-    "pubDate": "2026-12-05T22:22:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "IETF 127 Highlights",
     "link": "http://www.ietf.org/blog/ietf127-recap/",
     "description": "More than 900 onsite participants and more than 900 remote gathered for the IETF 127 meeting 14–20 November 2026 at the Hilton San Francisco Union Square in San Francisco, California, and online, hosted by Verisign. The week included the IETF Hackathon and Code Sprint, five Birds…",
@@ -296,44 +328,12 @@
     "sourceIcon": "📋"
   },
   {
-    "title": "Five things I learned in five years of attending APNIC conferences",
-    "link": "https://blog.apnic.net/category/community/",
-    "description": "Guest Post: Tsung-Yi condenses five years of learning into five simple lessons that show how the Internet really works.",
-    "pubDate": "2026-11-26T23:16:52.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
-  },
-  {
-    "title": "Introducing Search for Agents",
-    "link": "https://developers.cloudflare.com/ai-search/",
-    "description": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
-    "pubDate": "2026-11-25T14:00:00.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
-    "title": "Probing DNS at Cloudflare",
-    "link": "https://blog.cloudflare.com/20-percent-internet-upgrade/#step-2-testing-and-automated-rollouts",
-    "description": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS.",
-    "pubDate": "2026-11-23T14:00:00.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
     "title": "Would You Have Noticed? A Blind Test of BGP Anomaly Detection",
     "link": "https://labs.ripe.net/author/shadi-motaali/would-you-have-noticed-a-blind-test-of-bgp-anomaly-detection/",
     "description": "We built a BGP anomaly detector on public RIPE RIS data and tested it on the 2025 Iberian blackout and in a blind test with a network's operations team. It holds up within one network, but not across networks of different shapes. We describe the results and ask for operator input…",
     "pubDate": "2026-11-23T09:29:10.000Z",
     "source": "RIPE Labs",
     "sourceIcon": "🌍"
-  },
-  {
-    "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-    "link": "https://github.com/ruby/ruby/security/advisories/GHSA-34m4-m9fh-gqp5",
-    "description": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap.",
-    "pubDate": "2026-11-20T20:24:38.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
   },
   {
     "title": "Is It the Network or the Website?",
