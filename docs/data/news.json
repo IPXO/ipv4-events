@@ -1,5 +1,45 @@
 [
   {
+    "title": "Vibe-Coded Phishing Kits: The DNS Trail of BlackApex and SPY",
+    "link": "https://circleid.com/posts/vibe&#45;coded&#45;phishing&#45;kits&#45;the&#45;dns&#45;trail&#45;of&#45;blackapex&#45;and&#45;spy",
+    "description": "A DNS investigation into suspected AI-generated phishing kits BlackApex and SPY uncovers hundreds of related infrastructure indicators, highlighting the value of historical DNS data and early detection of malicious domain registrations.",
+    "pubDate": "2026-12-11T18:39:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "IPv4 at $13 an Address: What the Price Collapse Changes for IP Leasing",
+    "link": "https://circleid.com/posts/ipv4&#45;at&#45;13&#45;an&#45;address&#45;what&#45;the&#45;price&#45;collapse&#45;changes&#45;for&#45;ip&#45;leasing",
+    "description": "IPv4 sale prices have fallen substantially faster than lease rates, reshaping the economics of address ownership and leasing, influencing network operators' purchasing decisions and raising questions about IPv6 adoption and market transparency.",
+    "pubDate": "2026-12-11T18:27:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Stop Worrying About AI Site Builders: Empty Domains Pose the Greater Renewal Risk",
+    "link": "https://circleid.com/posts/stop&#45;worrying&#45;about&#45;ai&#45;site&#45;builders&#45;empty&#45;domains&#45;pose&#45;the&#45;greater&#45;renewal&#45;risk",
+    "description": "Are AI-built websites going to lapse at first renewal? On new .uk domains, the build tool doesn't really matter, but a live site does: 80-83% renewed when one existed two weeks before expiry, against 68% when none did. And Lovable? A tiny segment that renews better than average.",
+    "pubDate": "2026-12-11T16:36:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+    "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "description": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+    "pubDate": "2026-12-11T15:59:41.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+    "link": "https://blog.cloudflare.com/cloudflares-most-efficient-ai-inference-engine",
+    "description": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+    "pubDate": "2026-12-11T14:00:00.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
     "title": "Almost 30 years since Tonga&#8217;s first ping",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "In January 1997, Tonga sent its first successful ping over a newly commissioned 64kbps VSAT link. Eric Gullicshen recalls the deployment and the networking landscape that surrounded this milestone in Tonga’s Internet history.",
@@ -168,30 +208,6 @@
     "sourceIcon": "🌏"
   },
   {
-    "title": "A Free For-Sale Sign in DNS: What RFC 10023 Means for Domain Investors",
-    "link": "https://circleid.com/posts/a&#45;free&#45;for&#45;sale&#45;sign&#45;in&#45;dns&#45;what&#45;rfc&#45;10023&#45;means&#45;for&#45;domain&#45;investors",
-    "description": "RFC 10023 enables domain owners to signal their willingness to sell through DNS records without listing fees, offering potential opportunities for buyer discovery while raising questions about pricing, negotiation leverage and privacy.",
-    "pubDate": "2026-12-07T22:41:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "An Expired DMARC Reporting Domain Exposed the Security Telemetry of 80 Organizations",
-    "link": "https://circleid.com/posts/an&#45;expired&#45;dmarc&#45;reporting&#45;domain&#45;exposed&#45;the&#45;security&#45;telemetry&#45;of&#45;80&#45;organizations",
-    "description": "A Dutch IT provider's expired domain left 80 organizations' DMARC reports exposed. Researchers who registered the domain received data covering 41,149 email messages in one month, revealing security and privacy risks associated with overlooked DNS records.",
-    "pubDate": "2026-12-07T16:35:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "GDTC 2026 Unveils Agenda: Let&#8217;s Build AI Infrastructure Together",
-    "link": "https://circleid.com/posts/full&#45;agenda&#45;unveiled&#45;gdtc&#45;2026&#45;on&#45;december&#45;9&#45;lets&#45;build&#45;ai&#45;infrastructure&#45;together",
-    "description": "The 2026 Global Data and AI Technology Conference in Beijing will bring together international technology leaders to examine AI infrastructure, trusted data spaces, computing networks, IPv6 deployment and emerging Internet architectures.",
-    "pubDate": "2026-12-07T15:53:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "Introducing Registry Check: A Simpler Way to Keep Registry Information Accurate",
     "link": "https://labs.ripe.net/author/smahena-amakran/introducing-registry-check-a-simpler-way-to-keep-registry-information-accurate/",
     "description": "Registry Check, now available in the LIR Portal, lets invited RIPE NCC members review and confirm their details in their own time. The goal: less time arranging checks, an easier process for members, and a RIPE Registry that stays accurate and up to date.",
@@ -264,14 +280,6 @@
     "sourceIcon": "🌏"
   },
   {
-    "title": "Varlock is joining Cloudflare",
-    "link": "https://varlock.dev",
-    "description": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
-    "pubDate": "2026-12-02T14:00:00.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
     "title": "Changing Responsibility for IoT and Device Security",
     "link": "https://labs.ripe.net/author/kathleen_moriarty/changing-responsibility-for-iot-and-device-security/",
     "description": "A shop owner buying a new fridge shouldn’t need to be an expert in Internet security. After a series of attacks on supermarket refrigeration systems in Europe, Kathleen Moriarty looks at what manufacturers can do to make connected devices secure by default.",
@@ -310,14 +318,6 @@
     "pubDate": "2026-12-01T04:20:23.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
-  },
-  {
-    "title": "Post-quantum cryptography is still safe",
-    "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
-    "description": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows…",
-    "pubDate": "2026-12-01T01:04:14.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
   },
   {
     "title": "IETF Wiki and Notes update",
