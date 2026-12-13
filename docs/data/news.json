@@ -1,5 +1,21 @@
 [
   {
+    "title": "Who Is the Domain Trust Badge For? A Reaction from an Asia Pacific Practitioner",
+    "link": "https://circleid.com/posts/who&#45;is&#45;the&#45;domain&#45;trust&#45;badge&#45;for&#45;a&#45;reaction&#45;from&#45;an&#45;asia&#45;pacific&#45;practitioner",
+    "description": "The Domain Trust Badge offers a potential benchmark for DNS abuse mitigation, but its credibility will depend on reliable measurement, trusted notifier standards and its ability to accommodate registries and registrars with varying resources.",
+    "pubDate": "2026-12-12T15:47:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Cryptographers Urge OpenAI and Anthropic to Restore AI Access for Cryptographic Research",
+    "link": "https://circleid.com/posts/cryptographers&#45;urge&#45;openai&#45;and&#45;anthropic&#45;to&#45;restore&#45;ai&#45;access&#45;for&#45;cryptographic&#45;research",
+    "description": "More than 100 cryptographers are seeking controlled access to advanced AI models, warning that restrictions introduced following the discovery of cryptographic weaknesses could hinder independent security research and leave defenders at a disadvantage.",
+    "pubDate": "2026-12-12T15:31:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
     "title": "Vibe-Coded Phishing Kits: The DNS Trail of BlackApex and SPY",
     "link": "https://circleid.com/posts/vibe&#45;coded&#45;phishing&#45;kits&#45;the&#45;dns&#45;trail&#45;of&#45;blackapex&#45;and&#45;spy",
     "description": "A DNS investigation into suspected AI-generated phishing kits BlackApex and SPY uncovers hundreds of related infrastructure indicators, highlighting the value of historical DNS data and early detection of malicious domain registrations.",
@@ -160,14 +176,6 @@
     "sourceIcon": "🔵"
   },
   {
-    "title": "IP Addresses Are the Quiet Part of the AI Economy: What Changes in 2027",
-    "link": "https://circleid.com/posts/ip&#45;addresses&#45;are&#45;the&#45;quiet&#45;part&#45;of&#45;the&#45;ai&#45;economy&#45;heres&#45;what&#45;changes&#45;in&#45;2027",
-    "description": "The AI infrastructure boom could reshape IPv4 markets in 2027, with shifting demand for leased addresses, greater scrutiny of asset value, regional allocation constraints and growing emphasis on IP reputation and automation.",
-    "pubDate": "2026-12-08T19:30:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "Making sites using Cloudflare easier to find",
     "link": "https://blog.cloudflare.com/cloudflare-openai-discovery-agentic-web/",
     "description": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
@@ -190,14 +198,6 @@
     "pubDate": "2026-12-08T11:11:02.000Z",
     "source": "RIPE Labs",
     "sourceIcon": "🌍"
-  },
-  {
-    "title": "AI, Cryptography and the Future of Internet Security",
-    "link": "https://circleid.com/posts/ai&#45;cryptography&#45;and&#45;the&#45;future&#45;of&#45;internet&#45;security",
-    "description": "Recent AI-assisted discoveries of cryptographic weaknesses highlight the growing gap between mathematical advances and infrastructure upgrades, underscoring the need for accelerated post-quantum migration, cryptographic agility, and international cooperation.",
-    "pubDate": "2026-12-08T00:10:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "Network Time at IETF 127",
@@ -472,11 +472,11 @@
     "sourceIcon": "📋"
   },
   {
-    "title": "Spurs boots VMware, cites 85% licensing saving",
-    "link": "https://www.theregister.com/on-prem/2026/09/03/spurs-boots-vmware-cites-85-licensing-saving/5294139",
-    "description": "Part of wider infrastructure replacement upgrade project with HPE",
-    "pubDate": "2026-09-03T10:00:00.000Z",
-    "source": "The Register",
-    "sourceIcon": "📰"
+    "title": "IETF 126 Highlights",
+    "link": "http://www.ietf.org/blog/ietf126-recap/",
+    "description": "The IETF 126 meeting was held 18–24 July 2026 at the Hilton Vienna Park in Vienna, Austria, and online, hosted by Cisco. The week included the IETF Hackathon and Code Sprint, the New Participants' Program, five Birds-of-a-Feather (BoF) sessions, and more than 100 working group an…",
+    "pubDate": "2026-09-01T22:48:00.000Z",
+    "source": "IETF",
+    "sourceIcon": "📋"
   }
 ]
