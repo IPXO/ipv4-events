@@ -1,5 +1,21 @@
 [
   {
+    "title": "Big, dumb networking",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "AI training networks are pushing the limits of speed and reliability by moving complexity out of network switches and into connected devices. Building big, dumb networks may work for AI training but does it suit other applications?",
+    "pubDate": "2026-12-14T04:27:24.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "Beyond Connectivity: Why the Fight Against DNS Abuse Must Become a Global and Inclusive Responsibility",
+    "link": "https://circleid.com/posts/beyond&#45;connectivity&#45;why&#45;the&#45;fight&#45;against&#45;dns&#45;abuse&#45;must&#45;become&#45;a&#45;global&#45;and&#45;inclusive&#45;responsibility",
+    "description": "Bridging the digital divide requires more than Internet connectivity. Accessible cybersecurity education, multilingual resources and stronger multistakeholder cooperation are essential to protecting vulnerable communities and making DNS abuse prevention more inclusive.",
+    "pubDate": "2026-12-14T01:16:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
     "title": "Who Is the Domain Trust Badge For? A Reaction from an Asia Pacific Practitioner",
     "link": "https://circleid.com/posts/who&#45;is&#45;the&#45;domain&#45;trust&#45;badge&#45;for&#45;a&#45;reaction&#45;from&#45;an&#45;asia&#45;pacific&#45;practitioner",
     "description": "The Domain Trust Badge offers a potential benchmark for DNS abuse mitigation, but its credibility will depend on reliable measurement, trusted notifier standards and its ability to accommodate registries and registrars with varying resources.",
@@ -168,14 +184,6 @@
     "sourceIcon": "🌏"
   },
   {
-    "title": "In the AI Boom, an Open .ai Isn&#8217;t an Open Name",
-    "link": "https://circleid.com/posts/in&#45;the&#45;ai&#45;boom&#45;an&#45;open&#45;.ai&#45;isnt&#45;an&#45;open&#45;name",
-    "description": "As AI fuels growth in US trademark filings, domain registration data suggests that an available .ai may conceal potential trademark conflicts, particularly when the corresponding .com is already registered.",
-    "pubDate": "2026-12-08T20:37:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "Making sites using Cloudflare easier to find",
     "link": "https://blog.cloudflare.com/cloudflare-openai-discovery-agentic-web/",
     "description": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
@@ -310,14 +318,6 @@
     "pubDate": "2026-12-01T13:16:50.000Z",
     "source": "RIPE Labs",
     "sourceIcon": "🌍"
-  },
-  {
-    "title": "Towards scalable and trusted time-sensitive networks",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "Guest Post: Time-sensitive networks are widely used in safety-critical applications with stringent timing requirements. DNaaS aims to bridge the trust gap between DetNet service requesters and providers, allowing deterministic communication services without direct trust.",
-    "pubDate": "2026-12-01T04:20:23.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
   },
   {
     "title": "IETF Wiki and Notes update",
@@ -472,11 +472,11 @@
     "sourceIcon": "📋"
   },
   {
-    "title": "IETF 126 Highlights",
-    "link": "http://www.ietf.org/blog/ietf126-recap/",
-    "description": "The IETF 126 meeting was held 18–24 July 2026 at the Hilton Vienna Park in Vienna, Austria, and online, hosted by Cisco. The week included the IETF Hackathon and Code Sprint, the New Participants' Program, five Birds-of-a-Feather (BoF) sessions, and more than 100 working group an…",
-    "pubDate": "2026-09-01T22:48:00.000Z",
-    "source": "IETF",
-    "sourceIcon": "📋"
+    "title": "Spurs boots VMware, cites 85% licensing saving",
+    "link": "https://www.theregister.com/on-prem/2026/09/03/spurs-boots-vmware-cites-85-licensing-saving/5294139",
+    "description": "Part of wider infrastructure replacement upgrade project with HPE",
+    "pubDate": "2026-09-03T10:00:00.000Z",
+    "source": "The Register",
+    "sourceIcon": "📰"
   }
 ]
