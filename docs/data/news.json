@@ -1,5 +1,101 @@
 [
   {
+    "title": "RootViz source code and daily datasets now available",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "Guest Post: SIDN Labs has released the RootViz source code and daily datasets, giving researchers and network operators new ways to analyse DNS root server reachability and latency. The release also includes API access to aggregated measurement results.",
+    "pubDate": "2026-12-15T03:31:31.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "ICANN Security Committee Calls for DNSSEC Post-Quantum Preparations to Begin Now",
+    "link": "https://circleid.com/posts/icann&#45;security&#45;committee&#45;calls&#45;for&#45;dnssec&#45;post&#45;quantum&#45;preparations&#45;to&#45;begin&#45;now",
+    "description": "ICANN's security advisory committee urges DNS operators, registries and registrars to prepare for quantum-resistant DNSSEC, addressing larger cryptographic signatures, infrastructure readiness, algorithm selection and operational barriers to migration.",
+    "pubDate": "2026-12-15T01:44:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Rough Consensus and Running Code: Showcasing DNSSEC Automation",
+    "link": "https://circleid.com/posts/rough&#45;consensus&#45;and&#45;running&#45;code&#45;showcasing&#45;dnssec&#45;automation",
+    "description": "Marking the recent publication of RFC 10026 (BCP 246), this piece looks at running implementations by several operators (both parent- and child-side). While their deployments differ, all of them agree on one thing: it works.",
+    "pubDate": "2026-12-14T20:16:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "International Operation Against Akira Ransomware Disrupts More Than 300 Servers and Domains",
+    "link": "https://circleid.com/posts/international&#45;operation&#45;against&#45;akira&#45;ransomware&#45;disrupts&#45;more&#45;than&#45;300&#45;servers&#45;and&#45;domains",
+    "description": "Authorities dismantled hosting infrastructure supporting Akira and other cybercriminal groups, seized more than €3 million and issued hundreds of abuse notifications to Internet service providers in a coordinated international operation.",
+    "pubDate": "2026-12-14T17:24:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+    "link": "https://www.cloudflare.com/learning/privacy/what-is-warrant-canary/",
+    "description": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+    "pubDate": "2026-12-14T17:16:25.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "November 2026 IPv4 Market Report: Mid-Sized Blocks Lead Gains as Pricing Gaps Narrow",
+    "link": "https://circleid.com/posts/november&#45;2026&#45;ipv4&#45;market&#45;report&#45;mid&#45;sized&#45;blocks&#45;lead&#45;gains&#45;as&#45;pricing&#45;gaps&#45;narrow",
+    "description": "IPv4 prices continued their recovery in November, with mid-sized allocations recording further gains, larger blocks holding steady and smaller blocks becoming less expensive, narrowing pricing gaps and reshaping acquisition considerations heading into 2027.",
+    "pubDate": "2026-12-14T16:44:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Cisco to Withdraw OpenDNS From Belgium Over Court-Ordered DNS Blocking",
+    "link": "https://circleid.com/posts/cisco&#45;to&#45;withdraw&#45;opendns&#45;from&#45;belgium&#45;over&#45;court&#45;ordered&#45;dns&#45;blocking",
+    "description": "Cisco will suspend OpenDNS in Belgium on December 17, ahead of Cloudflare's planned withdrawal in January, as national copyright enforcement measures raise concerns about fragmentation of Europe's Internet infrastructure market.",
+    "pubDate": "2026-12-14T14:54:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "ICANN and UN Economic Commission for Africa Sign Agreement on DNS Cooperation",
+    "link": "https://circleid.com/posts/icann&#45;and&#45;un&#45;economic&#45;commission&#45;for&#45;africa&#45;sign&#45;agreement&#45;on&#45;dns&#45;cooperation",
+    "description": "The agreement outlines potential cooperation on multilingual Internet access, Universal Acceptance and DNS security training for African country-code domain registries, without committing ICANN to financial support.",
+    "pubDate": "2026-12-14T14:46:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Internet Operator: Network Planning as Strategy Game",
+    "link": "https://labs.ripe.net/author/alptekin-sunnetci/internet-operator-network-planning-as-strategy-game/",
+    "description": "Ever wondered what it's like to run your own ISP? As a network planner, I realised that many of the decisions I make at work would make for a pretty good strategy game. So I built one for fellow network operators and Internet enthusiasts alike.",
+    "pubDate": "2026-12-14T14:42:33.000Z",
+    "source": "RIPE Labs",
+    "sourceIcon": "🌍"
+  },
+  {
+    "title": "Jevons Paradox: How AI Could Drive a New Wave of Domain Name Demand",
+    "link": "https://circleid.com/posts/jevons&#45;paradox&#45;how&#45;ai&#45;could&#45;drive&#45;a&#45;new&#45;wave&#45;of&#45;domain&#45;name&#45;demand",
+    "description": "Falling AI costs could lower barriers to entrepreneurship, enabling more people to launch and test business ideas. As Jevons paradox suggests, these efficiency gains could fuel greater demand for domain names.",
+    "pubDate": "2026-12-14T14:26:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "The Wisdom of &#8220;Don&#8217;t Fix It&#8221; in an Age of Continuous Change: Governing Critical Internet Infrastructure",
+    "link": "https://circleid.com/posts/wisdom&#45;of&#45;dont&#45;fix&#45;it&#45;in&#45;an&#45;age&#45;of&#45;continuous&#45;change&#45;governing&#45;critical&#45;internet&#45;infrastructure",
+    "description": "Critical Internet infrastructure requires a balance between timely security updates and operational stability. The FAA ground stop illustrates why cross-layer dependencies, controlled deployment and institutional accountability must be central to infrastructure modernization and …",
+    "pubDate": "2026-12-14T14:24:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Programmable Flow Protection is now generally available",
+    "link": "https://www.cloudflare.com/learning/ddos/udp-flood-ddos-attack/",
+    "description": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+    "pubDate": "2026-12-14T14:00:00.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
     "title": "Big, dumb networking",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "AI training networks are pushing the limits of speed and reliability by moving complexity out of network switches and into connected devices. Building big, dumb networks may work for AI training but does it suit other applications?",
@@ -20,38 +116,6 @@
     "link": "https://circleid.com/posts/who&#45;is&#45;the&#45;domain&#45;trust&#45;badge&#45;for&#45;a&#45;reaction&#45;from&#45;an&#45;asia&#45;pacific&#45;practitioner",
     "description": "The Domain Trust Badge offers a potential benchmark for DNS abuse mitigation, but its credibility will depend on reliable measurement, trusted notifier standards and its ability to accommodate registries and registrars with varying resources.",
     "pubDate": "2026-12-12T15:47:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Cryptographers Urge OpenAI and Anthropic to Restore AI Access for Cryptographic Research",
-    "link": "https://circleid.com/posts/cryptographers&#45;urge&#45;openai&#45;and&#45;anthropic&#45;to&#45;restore&#45;ai&#45;access&#45;for&#45;cryptographic&#45;research",
-    "description": "More than 100 cryptographers are seeking controlled access to advanced AI models, warning that restrictions introduced following the discovery of cryptographic weaknesses could hinder independent security research and leave defenders at a disadvantage.",
-    "pubDate": "2026-12-12T15:31:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Vibe-Coded Phishing Kits: The DNS Trail of BlackApex and SPY",
-    "link": "https://circleid.com/posts/vibe&#45;coded&#45;phishing&#45;kits&#45;the&#45;dns&#45;trail&#45;of&#45;blackapex&#45;and&#45;spy",
-    "description": "A DNS investigation into suspected AI-generated phishing kits BlackApex and SPY uncovers hundreds of related infrastructure indicators, highlighting the value of historical DNS data and early detection of malicious domain registrations.",
-    "pubDate": "2026-12-11T18:39:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "IPv4 at $13 an Address: What the Price Collapse Changes for IP Leasing",
-    "link": "https://circleid.com/posts/ipv4&#45;at&#45;13&#45;an&#45;address&#45;what&#45;the&#45;price&#45;collapse&#45;changes&#45;for&#45;ip&#45;leasing",
-    "description": "IPv4 sale prices have fallen substantially faster than lease rates, reshaping the economics of address ownership and leasing, influencing network operators' purchasing decisions and raising questions about IPv6 adoption and market transparency.",
-    "pubDate": "2026-12-11T18:27:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Stop Worrying About AI Site Builders: Empty Domains Pose the Greater Renewal Risk",
-    "link": "https://circleid.com/posts/stop&#45;worrying&#45;about&#45;ai&#45;site&#45;builders&#45;empty&#45;domains&#45;pose&#45;the&#45;greater&#45;renewal&#45;risk",
-    "description": "Are AI-built websites going to lapse at first renewal? On new .uk domains, the build tool doesn't really matter, but a live site does: 80-83% renewed when one existed two weeks before expiry, against 68% when none did. And Lovable? A tiny segment that renews better than average.",
-    "pubDate": "2026-12-11T16:36:00.000Z",
     "source": "CircleID",
     "sourceIcon": "🔵"
   },
@@ -78,22 +142,6 @@
     "pubDate": "2026-12-11T03:15:13.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
-  },
-  {
-    "title": "What 152 String Replacements Reveal About the 2026 gTLD Contention Sets",
-    "link": "https://circleid.com/posts/152&#45;applications&#45;switched&#45;strings&#45;what&#45;that&#45;says&#45;about&#45;the&#45;2026&#45;contention&#45;sets",
-    "description": "ICANN's string replacement period reduced the number of applications in contention from 891 to 705, reshaping the competitive landscape of the 2026 new gTLD round while leaving significant uncertainty over future auctions and valuations.",
-    "pubDate": "2026-12-10T17:53:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Cloudflare to Withdraw 1.1.1.1 DNS Resolver From Belgium Over Court-Ordered Blocking",
-    "link": "https://circleid.com/posts/cloudflare&#45;to&#45;withdraw&#45;1.1.1.1&#45;dns&#45;resolver&#45;from&#45;belgium&#45;over&#45;court&#45;ordered&#45;blocking",
-    "description": "Facing daily penalties of €100,000 over court-ordered DNS blocking, Cloudflare will discontinue its public resolver in Belgium on January 2, raising concerns about potential disruptions to critical infrastructure and connected devices.",
-    "pubDate": "2026-12-10T15:37:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "What we learned from scaling Git to 40 million repos in 3 months",
@@ -136,22 +184,6 @@
     "sourceIcon": "☁️"
   },
   {
-    "title": "Brand Registry Group Warns of Consumer Confusion Over .brand Applications",
-    "link": "https://circleid.com/posts/brand&#45;registry&#45;group&#45;warns&#45;of&#45;consumer&#45;confusion&#45;over&#45;.brand&#45;applications",
-    "description": "The Brand Registry Group has urged ICANN to examine whether delegating .brand as a generic top-level domain could create consumer confusion, facilitate impersonation and weaken trust in brand-associated domain names.",
-    "pubDate": "2026-12-09T15:56:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "AI Agents Can Already Buy Domains, but Who Sets the Rules?",
-    "link": "https://circleid.com/posts/ai&#45;agents&#45;can&#45;already&#45;buy&#45;domains&#45;but&#45;who&#45;sets&#45;the&#45;rules",
-    "description": "As AI agents gain the ability to register and manage domain names, registrars face a new challenge: developing common standards for permissions, operational safeguards, accountability and verifiable chains of authorization.",
-    "pubDate": "2026-12-09T15:33:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "Engineering for Continuity in RPKI Certification",
     "link": "https://labs.ripe.net/author/job/engineering-for-continuity-in-rpki-certification/",
     "description": "On 18 November 2026 the RIPE NCC published a renewed RPKI Trust Anchor certificate before the start of its usability period. Some validators fell back to a previously fetched, still-valid certificate. Others rejected the entire RIPE NCC RPKI hierarchy. We describe what happened a…",
@@ -182,14 +214,6 @@
     "pubDate": "2026-12-09T03:34:01.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
-  },
-  {
-    "title": "Making sites using Cloudflare easier to find",
-    "link": "https://blog.cloudflare.com/cloudflare-openai-discovery-agentic-web/",
-    "description": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
-    "pubDate": "2026-12-08T19:06:08.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
   },
   {
     "title": "What I Learned as an ARIN Fellow",
@@ -264,14 +288,6 @@
     "sourceIcon": "🌏"
   },
   {
-    "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-    "link": "https://blog.cloudflare.com/introducing-universal-ssl/",
-    "description": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
-    "pubDate": "2026-12-03T12:13:29.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
     "title": "What the RETN Order Exposes",
     "link": "https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes/",
     "description": "On 27 November the US Department of Commerce filed an order that bars RETN (AS9002) from providing transit, peering, exchange access and BGP routing in the US or to US persons from 1 January 2027. I want to look at what follows from it and what it shows about how exposed the rest…",
@@ -304,14 +320,6 @@
     "sourceIcon": "🌍"
   },
   {
-    "title": "Changing responsibility for IoT and device security",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "Guest Post: Insecure IoT devices can expose businesses and critical systems to attack. Clearer vendor guidance and visible built-in protections can help shift responsibility from buyers to vendors and promote security by design and by default.",
-    "pubDate": "2026-12-02T05:44:38.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
-  },
-  {
     "title": "GM October 2026: A Look at Voter Turnout",
     "link": "https://labs.ripe.net/author/ilke-ilhan/gm-october-2026-a-look-at-voter-turnout/",
     "description": "A change to the Articles of Association, the cost of renewing our infrastructure and a vote on what to do with the surplus all featured at the October RIPE NCC General Meeting. So what did voter turnout look like?",
@@ -340,14 +348,6 @@
     "link": "https://labs.ripe.net/author/ciprian-lucanu/is-it-the-network-or-the-website/",
     "description": "Some visitors couldn't open a US school's website. Packet captures showed a mobile carrier forging TLS replies and a VPN refusing DNS lookups, both because the domain was on a reputation blocklist. With a credit grant from RIPE Atlas, we checked DNS and TLS from 45 probes inside …",
     "pubDate": "2026-11-19T09:57:50.000Z",
-    "source": "RIPE Labs",
-    "sourceIcon": "🌍"
-  },
-  {
-    "title": "Who’s Delivering GTA 6? A RIPE Atlas Measurement Story",
-    "link": "https://labs.ripe.net/author/emileaben/whos-delivering-gta-6-a-ripe-atlas-measurement-story/",
-    "description": "How do you deliver a 200 GB game to millions of players? As GTA 6 pre-loads got underway last week, we turned to RIPE Atlas to examine how DNS and content delivery networks help PlayStation and Xbox share the load.",
-    "pubDate": "2026-11-18T13:48:32.000Z",
     "source": "RIPE Labs",
     "sourceIcon": "🌍"
   },
