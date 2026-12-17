@@ -1,5 +1,101 @@
 [
   {
+    "title": "Prioritizing MASQUE flows with client-relay cooperation",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "Guest Post: MASQUE can do more than tunnel. Researchers show how client-relay cooperation brings QUIC features to tunnelled traffic.",
+    "pubDate": "2026-12-17T04:03:56.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "ICANN Seeks Candidates for Nine Leadership Positions in 2027",
+    "link": "https://circleid.com/posts/icann&#45;seeks&#45;candidates&#45;for&#45;nine&#45;leadership&#45;positions&#45;in&#45;2027",
+    "description": "ICANN's Nominating Committee seeks candidates for nine leadership positions spanning its Board, policy councils and At-Large Advisory Committee, offering opportunities to shape Internet governance and domain name policy.",
+    "pubDate": "2026-12-17T00:52:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Google Agrees to $1 Billion FTC Settlement, Will Let Schools and Parents Turn Off AI in Search",
+    "link": "https://circleid.com/posts/google&#45;agrees&#45;to&#45;1&#45;billion&#45;ftc&#45;settlement&#45;will&#45;let&#45;schools&#45;and&#45;parents&#45;turn&#45;off&#45;ai&#45;in&#45;search",
+    "description": "Google would pay a record $1 billion to settle FTC allegations that it enabled Gemini for children without adequate consent, while giving schools and parents the ability to disable AI features in Search.",
+    "pubDate": "2026-12-16T20:11:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "An Open Letter to the Chief of the UK Secret Intelligence Service re: Regulating AI",
+    "link": "https://circleid.com/posts/an&#45;open&#45;letter&#45;to&#45;the&#45;chief&#45;of&#45;the&#45;uk&#45;secret&#45;intelligence&#45;service&#45;re&#45;regulating&#45;ai",
+    "description": "Responding to MI6 Chief Blaise Metreweli's call for stronger AI safeguards, Bruce Levinson proposes a two-track regulatory framework combining technical standards and government oversight to protect national security while preserving innovation and economic competitiveness.",
+    "pubDate": "2026-12-16T19:13:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Domain Extension Crazes: How Trends and Current Events Shape the Market",
+    "link": "https://circleid.com/posts/domain&#45;extension&#45;crazes&#45;how&#45;trends&#45;and&#45;current&#45;events&#45;shape&#45;the&#45;market",
+    "description": "Slovenia's .si is attracting speculation as interest in super intelligence grows. The histories of .ai, .io and .xyz illustrate how market trends can drive domain registrations without guaranteeing lasting adoption.",
+    "pubDate": "2026-12-16T18:47:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Accelerating Responsibly Into Cryptography&#8217;s Next Half Century",
+    "link": "https://circleid.com/posts/accelerating&#45;responsibly&#45;into&#45;cryptographys&#45;next&#45;half&#45;century",
+    "description": "Recent AI-driven advances in cryptographic problem-solving may accelerate next-generation and post-quantum cryptography timelines, but cryptographic resilience still demands continuous improvement, algorithm diversity and engagement with industry standards to address diverse emer…",
+    "pubDate": "2026-12-16T18:31:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "How Safe Are Our Organisations from US Sanctions?",
+    "link": "https://labs.ripe.net/author/timo-hilbrink/how-safe-are-our-organisations-from-us-sanctions/",
+    "description": "In August, US sanctions against an Italian service provider took autistici.org out of the DNS. At RIPE 93, I asked whether those of us who depend on domains like .org and .net are prepared for something like this.",
+    "pubDate": "2026-12-16T14:52:52.000Z",
+    "source": "RIPE Labs",
+    "sourceIcon": "🌍"
+  },
+  {
+    "title": "A year in milliseconds: 2026 Radar Year in Review",
+    "link": "https://radar.cloudflare.com/year-in-review/2026",
+    "description": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+    "pubDate": "2026-12-16T14:01:07.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+    "link": "https://openid.net/developers/how-connect-works/",
+    "description": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+    "pubDate": "2026-12-16T14:00:00.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+    "link": "https://blog.cloudflare.com/making-ai-search-smarter/",
+    "description": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+    "pubDate": "2026-12-16T14:00:00.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "Community Input on ISE Selection Criteria: Survey Results",
+    "link": "http://www.ietf.org/blog/ise-selection-criteria-survey-results/",
+    "description": "The Internet Architecture Board (IAB) has published the results of its survey to gather community input on the selection criteria for a future Independent Submissions Editor (ISE). The findings highlight the importance respondents place on high-quality publications and a transpar…",
+    "pubDate": "2026-12-16T10:00:00.000Z",
+    "source": "IETF",
+    "sourceIcon": "📋"
+  },
+  {
+    "title": "Five Years of Strategy, Change and Trust",
+    "link": "https://labs.ripe.net/author/hisham_ibrahim/five-years-of-strategy-change-and-trust/",
+    "description": "As the RIPE NCC 2022–2026 strategy draws to a close, the experience of External Engagement and Community shows how evidence, regional partnerships and capable teams can turn a shared direction into practical change.",
+    "pubDate": "2026-12-16T08:25:18.000Z",
+    "source": "RIPE Labs",
+    "sourceIcon": "🌍"
+  },
+  {
     "title": "Seventy AS 0 ASPA objects and the networks behind them",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "Guest Post: ASPA counts show how widely it's adopted, not how much each object matters. A closer look at 70 AS 0 ASPAs shows why a network’s position in the AS graph can matter far more than the number of objects published.",
@@ -80,44 +176,12 @@
     "sourceIcon": "🔵"
   },
   {
-    "title": "Cisco to Withdraw OpenDNS From Belgium Over Court-Ordered DNS Blocking",
-    "link": "https://circleid.com/posts/cisco&#45;to&#45;withdraw&#45;opendns&#45;from&#45;belgium&#45;over&#45;court&#45;ordered&#45;dns&#45;blocking",
-    "description": "Cisco will suspend OpenDNS in Belgium on December 17, ahead of Cloudflare's planned withdrawal in January, as national copyright enforcement measures raise concerns about fragmentation of Europe's Internet infrastructure market.",
-    "pubDate": "2026-12-14T14:54:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "ICANN and UN Economic Commission for Africa Sign Agreement on DNS Cooperation",
-    "link": "https://circleid.com/posts/icann&#45;and&#45;un&#45;economic&#45;commission&#45;for&#45;africa&#45;sign&#45;agreement&#45;on&#45;dns&#45;cooperation",
-    "description": "The agreement outlines potential cooperation on multilingual Internet access, Universal Acceptance and DNS security training for African country-code domain registries, without committing ICANN to financial support.",
-    "pubDate": "2026-12-14T14:46:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "Internet Operator: Network Planning as Strategy Game",
     "link": "https://labs.ripe.net/author/alptekin-sunnetci/internet-operator-network-planning-as-strategy-game/",
     "description": "Ever wondered what it's like to run your own ISP? As a network planner, I realised that many of the decisions I make at work would make for a pretty good strategy game. So I built one for fellow network operators and Internet enthusiasts alike.",
     "pubDate": "2026-12-14T14:42:33.000Z",
     "source": "RIPE Labs",
     "sourceIcon": "🌍"
-  },
-  {
-    "title": "Jevons Paradox: How AI Could Drive a New Wave of Domain Name Demand",
-    "link": "https://circleid.com/posts/jevons&#45;paradox&#45;how&#45;ai&#45;could&#45;drive&#45;a&#45;new&#45;wave&#45;of&#45;domain&#45;name&#45;demand",
-    "description": "Falling AI costs could lower barriers to entrepreneurship, enabling more people to launch and test business ideas. As Jevons paradox suggests, these efficiency gains could fuel greater demand for domain names.",
-    "pubDate": "2026-12-14T14:26:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "The Wisdom of &#8220;Don&#8217;t Fix It&#8221; in an Age of Continuous Change: Governing Critical Internet Infrastructure",
-    "link": "https://circleid.com/posts/wisdom&#45;of&#45;dont&#45;fix&#45;it&#45;in&#45;an&#45;age&#45;of&#45;continuous&#45;change&#45;governing&#45;critical&#45;internet&#45;infrastructure",
-    "description": "Critical Internet infrastructure requires a balance between timely security updates and operational stability. The FAA ground stop illustrates why cross-layer dependencies, controlled deployment and institutional accountability must be central to infrastructure modernization and …",
-    "pubDate": "2026-12-14T14:24:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "Programmable Flow Protection is now generally available",
@@ -134,14 +198,6 @@
     "pubDate": "2026-12-14T04:27:24.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
-  },
-  {
-    "title": "Beyond Connectivity: Why the Fight Against DNS Abuse Must Become a Global and Inclusive Responsibility",
-    "link": "https://circleid.com/posts/beyond&#45;connectivity&#45;why&#45;the&#45;fight&#45;against&#45;dns&#45;abuse&#45;must&#45;become&#45;a&#45;global&#45;and&#45;inclusive&#45;responsibility",
-    "description": "Bridging the digital divide requires more than Internet connectivity. Accessible cybersecurity education, multilingual resources and stronger multistakeholder cooperation are essential to protecting vulnerable communities and making DNS abuse prevention more inclusive.",
-    "pubDate": "2026-12-14T01:16:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
@@ -200,36 +256,12 @@
     "sourceIcon": "🌏"
   },
   {
-    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-    "link": "https://github.com/cloudflare/security-audit-skill",
-    "description": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
-    "pubDate": "2026-12-09T20:27:24.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
     "title": "Engineering for Continuity in RPKI Certification",
     "link": "https://labs.ripe.net/author/job/engineering-for-continuity-in-rpki-certification/",
     "description": "On 18 November 2026 the RIPE NCC published a renewed RPKI Trust Anchor certificate before the start of its usability period. Some validators fell back to a previously fetched, still-valid certificate. Others rejected the entire RIPE NCC RPKI hierarchy. We describe what happened a…",
     "pubDate": "2026-12-09T14:00:37.000Z",
     "source": "RIPE Labs",
     "sourceIcon": "🌍"
-  },
-  {
-    "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
-    "link": "https://blog.cloudflare.com/the-rum-diaries-enabling-web-analytics-by-default#what-does-privacy-first-mean",
-    "description": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
-    "pubDate": "2026-12-09T14:00:00.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
-    "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
-    "link": "https://freedomhouse.org/",
-    "description": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
-    "pubDate": "2026-12-09T14:00:00.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
   },
   {
     "title": "What South Korea&#8217;s PQC pilots could teach Asia Pacific operators about QUIC",
@@ -304,14 +336,6 @@
     "sourceIcon": "🌎"
   },
   {
-    "title": "Why SPF or DKIM can pass while DMARC fails",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "Guest Post: SPF and DKIM can both pass while DMARC fails because authentication alone is not enough. Here's how to troubleshoot the failure.",
-    "pubDate": "2026-12-03T23:41:22.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
-  },
-  {
     "title": "What the RETN Order Exposes",
     "link": "https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes/",
     "description": "On 27 November the US Department of Commerce filed an order that bars RETN (AS9002) from providing transit, peering, exchange access and BGP routing in the US or to US persons from 1 January 2027. I want to look at what follows from it and what it shows about how exposed the rest…",
@@ -350,22 +374,6 @@
     "pubDate": "2026-11-30T18:38:00.000Z",
     "source": "IETF",
     "sourceIcon": "📋"
-  },
-  {
-    "title": "Would You Have Noticed? A Blind Test of BGP Anomaly Detection",
-    "link": "https://labs.ripe.net/author/shadi-motaali/would-you-have-noticed-a-blind-test-of-bgp-anomaly-detection/",
-    "description": "We built a BGP anomaly detector on public RIPE RIS data and tested it on the 2025 Iberian blackout and in a blind test with a network's operations team. It holds up within one network, but not across networks of different shapes. We describe the results and ask for operator input…",
-    "pubDate": "2026-11-23T09:29:10.000Z",
-    "source": "RIPE Labs",
-    "sourceIcon": "🌍"
-  },
-  {
-    "title": "Is It the Network or the Website?",
-    "link": "https://labs.ripe.net/author/ciprian-lucanu/is-it-the-network-or-the-website/",
-    "description": "Some visitors couldn't open a US school's website. Packet captures showed a mobile carrier forging TLS replies and a VPN refusing DNS lookups, both because the domain was on a reputation blocklist. With a credit grant from RIPE Atlas, we checked DNS and TLS from 45 probes inside …",
-    "pubDate": "2026-11-19T09:57:50.000Z",
-    "source": "RIPE Labs",
-    "sourceIcon": "🌍"
   },
   {
     "title": "Grant Report: Markdown Support for GNU AutoGen",
@@ -468,14 +476,6 @@
     "link": "http://www.ietf.org/blog/rfc-editororg-update-202609/",
     "description": "New features implemented on RFC-Editor.org aim to make the site more useful and engaging for RFC consumers.",
     "pubDate": "2026-09-30T19:35:00.000Z",
-    "source": "IETF",
-    "sourceIcon": "📋"
-  },
-  {
-    "title": "IETF email infrastructure transition completed on 11 September",
-    "link": "http://www.ietf.org/blog/email-service-transition-2026-09/",
-    "description": "A transition to a new modern, modular, and containerized infrastructure for email services provided for ietf.org, iab.org, irtf.org, rfc-editor.org (including email lists) was completed on 11 September 2026.",
-    "pubDate": "2026-09-11T20:38:00.000Z",
     "source": "IETF",
     "sourceIcon": "📋"
   }
