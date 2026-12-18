@@ -1,5 +1,69 @@
 [
   {
+    "title": "When does a small GPU cluster need RDMA? RoCE on a single switch",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "Guest Post: When an AI model outgrows a single GPU server, adding a high-performance network isn’t necessarily the first step. Understanding how the model is split, measuring its performance, and scaling progressively can help you decide when standard Ethernet is enough and when …",
+    "pubDate": "2026-12-18T04:41:16.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "ICANN seeks candidates for nine leadership positions in 2027",
+    "link": "https://blog.apnic.net/category/community/",
+    "description": "ICANN's Nominating Committee has opened applications for nine leadership positions in 2027.",
+    "pubDate": "2026-12-18T00:30:00.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "Montenegro Requires Identity Checks for .me Registrants and 25 Years of Data Retention",
+    "link": "https://circleid.com/posts/montenegro&#45;requires&#45;identity&#45;checks&#45;for&#45;.me&#45;registrants&#45;and&#45;25&#45;years&#45;of&#45;data&#45;retention",
+    "description": "Montenegro's .me registry and registrars must verify registrants' identities, conduct annual compliance checks, and retain personal data for 25 years after registration rights end. Authorities can obtain records within 72 hours of a justified request.",
+    "pubDate": "2026-12-17T15:06:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "CSuite Phishing and RMM Abuse Target the US and the EU",
+    "link": "https://circleid.com/posts/csuite&#45;phishing&#45;and&#45;rmm&#45;abuse&#45;target&#45;the&#45;us&#45;and&#45;the&#45;eu",
+    "description": "A DNS investigation into CSuite's phishing and remote-access campaigns uncovered 56 additional malicious IP addresses and found that 24 domains had been flagged as malicious up to 297 days before researchers identified them.",
+    "pubDate": "2026-12-17T14:51:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "When the Registrar Falls: Nameserver Authority Is Security-Critical",
+    "link": "https://circleid.com/posts/when&#45;the&#45;registrar&#45;falls&#45;nameserver&#45;authority&#45;is&#45;security&#45;critical",
+    "description": "The breach at Dominios.pt highlights how unauthorized nameserver changes could redirect an organization's web and email traffic without compromising its servers, underscoring the need to protect registrar accounts as privileged infrastructure accounts.",
+    "pubDate": "2026-12-17T14:22:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Does DMARC p=reject Improve Deliverability?",
+    "link": "https://circleid.com/posts/does&#45;dmarc&#45;preject&#45;improve&#45;deliverability",
+    "description": "A DMARC reject policy may offer no direct advantage in inbox placement, but it can help protect sender reputation by preventing spoofed email from triggering spam complaints, blocklist listings, and erosion of recipient trust.",
+    "pubDate": "2026-12-17T14:06:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "ARIN Bits: December 2026",
+    "link": "https://www.arin.net/blog/2026/12/17/arin-bits-dec-2026/",
+    "description": "As 2026 draws to a close, we’re rounding up the final quarter’s key updates, from newly elected volunteers and new BGP tools in ARIN Online to ARIN 58 highlights, 2027 fee changes, and upcoming chances to get involved.",
+    "pubDate": "2026-12-17T14:00:00.000Z",
+    "source": "ARIN",
+    "sourceIcon": "🌎"
+  },
+  {
+    "title": "Observing BGP During the November RPKI Incident",
+    "link": "https://labs.ripe.net/author/next-hopself/observing-bgp-during-the-november-rpki-incident/",
+    "description": "Thousands of previously Invalid routes suddenly became visible in BGP during the RIPE NCC’s RPKI incident on 18 November. Others disappeared from view altogether. We take a closer look at what this has to tell us about the role of RPKI in the stability of Internet routing.",
+    "pubDate": "2026-12-17T13:26:47.000Z",
+    "source": "RIPE Labs",
+    "sourceIcon": "🌍"
+  },
+  {
     "title": "Prioritizing MASQUE flows with client-relay cooperation",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "Guest Post: MASQUE can do more than tunnel. Researchers show how client-relay cooperation brings QUIC features to tunnelled traffic.",
@@ -136,44 +200,12 @@
     "sourceIcon": "🌏"
   },
   {
-    "title": "ICANN Security Committee Calls for DNSSEC Post-Quantum Preparations to Begin Now",
-    "link": "https://circleid.com/posts/icann&#45;security&#45;committee&#45;calls&#45;for&#45;dnssec&#45;post&#45;quantum&#45;preparations&#45;to&#45;begin&#45;now",
-    "description": "ICANN's security advisory committee urges DNS operators, registries and registrars to prepare for quantum-resistant DNSSEC, addressing larger cryptographic signatures, infrastructure readiness, algorithm selection and operational barriers to migration.",
-    "pubDate": "2026-12-15T01:44:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Rough Consensus and Running Code: Showcasing DNSSEC Automation",
-    "link": "https://circleid.com/posts/rough&#45;consensus&#45;and&#45;running&#45;code&#45;showcasing&#45;dnssec&#45;automation",
-    "description": "Marking the recent publication of RFC 10026 (BCP 246), this piece looks at running implementations by several operators (both parent- and child-side). While their deployments differ, all of them agree on one thing: it works.",
-    "pubDate": "2026-12-14T20:16:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "International Operation Against Akira Ransomware Disrupts More Than 300 Servers and Domains",
-    "link": "https://circleid.com/posts/international&#45;operation&#45;against&#45;akira&#45;ransomware&#45;disrupts&#45;more&#45;than&#45;300&#45;servers&#45;and&#45;domains",
-    "description": "Authorities dismantled hosting infrastructure supporting Akira and other cybercriminal groups, seized more than €3 million and issued hundreds of abuse notifications to Internet service providers in a coordinated international operation.",
-    "pubDate": "2026-12-14T17:24:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
     "link": "https://www.cloudflare.com/learning/privacy/what-is-warrant-canary/",
     "description": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
     "pubDate": "2026-12-14T17:16:25.000Z",
     "source": "Cloudflare",
     "sourceIcon": "☁️"
-  },
-  {
-    "title": "November 2026 IPv4 Market Report: Mid-Sized Blocks Lead Gains as Pricing Gaps Narrow",
-    "link": "https://circleid.com/posts/november&#45;2026&#45;ipv4&#45;market&#45;report&#45;mid&#45;sized&#45;blocks&#45;lead&#45;gains&#45;as&#45;pricing&#45;gaps&#45;narrow",
-    "description": "IPv4 prices continued their recovery in November, with mid-sized allocations recording further gains, larger blocks holding steady and smaller blocks becoming less expensive, narrowing pricing gaps and reshaping acquisition considerations heading into 2027.",
-    "pubDate": "2026-12-14T16:44:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "Internet Operator: Network Planning as Strategy Game",
@@ -304,22 +336,6 @@
     "sourceIcon": "🌍"
   },
   {
-    "title": "What would it really mean if RSA and ECC were &#8216;broken&#8217;",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "RSA underpins the security of the modern Internet and a lot of non-Internet technology systems. What happens if it breaks?",
-    "pubDate": "2026-12-07T05:00:00.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
-  },
-  {
-    "title": "APNIC EC appoints Bertrand Cherrier to NRO NC and Seluvaia Kauvaka to IANA RC",
-    "link": "https://blog.apnic.net/category/community/",
-    "description": "The APNIC Executive Council has appointed Bertrand Cherrier to the NRO NC for 2027 and Seluvaia Kauvaka to the IANA RC for 2027–2028. Both will represent the APNIC region in their respective roles.",
-    "pubDate": "2026-12-07T01:44:17.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
-  },
-  {
     "title": "IETF 127 Highlights",
     "link": "http://www.ietf.org/blog/ietf127-recap/",
     "description": "More than 900 onsite participants and more than 900 remote gathered for the IETF 127 meeting 14–20 November 2026 at the Hilton San Francisco Union Square in San Francisco, California, and online, hosted by Verisign. The week included the IETF Hackathon and Code Sprint, five Birds…",
@@ -356,14 +372,6 @@
     "link": "https://labs.ripe.net/author/fernandodpr/a-meshtasticmeshcore-bridge-at-ripe-93-what-i-built-what-it-measured-and-what-it-didnt/",
     "description": "There’s something in the air at RIPE Meetings. A small experiment in Sofia set out to connect two radio chat networks and ended up giving us a snapshot of the traffic one radio could hear from the meeting venue.",
     "pubDate": "2026-12-02T10:54:41.000Z",
-    "source": "RIPE Labs",
-    "sourceIcon": "🌍"
-  },
-  {
-    "title": "GM October 2026: A Look at Voter Turnout",
-    "link": "https://labs.ripe.net/author/ilke-ilhan/gm-october-2026-a-look-at-voter-turnout/",
-    "description": "A change to the Articles of Association, the cost of renewing our infrastructure and a vote on what to do with the surplus all featured at the October RIPE NCC General Meeting. So what did voter turnout look like?",
-    "pubDate": "2026-12-01T13:16:50.000Z",
     "source": "RIPE Labs",
     "sourceIcon": "🌍"
   },
@@ -460,14 +468,6 @@
     "link": "https://www.arin.net/blog/2026/10/09/cybersecurity-awareness-month/",
     "description": "October is Cybersecurity Awareness Month. ARIN Chief Information Security Officer Christian Johnson shares a quick reminder about the value of taking a few minutes to do some basic account housekeeping every now and then.",
     "pubDate": "2026-10-09T12:00:00.000Z",
-    "source": "ARIN",
-    "sourceIcon": "🌎"
-  },
-  {
-    "title": "Get to Know the Draft Policies Up for Discussion at ARIN 58",
-    "link": "https://www.arin.net/blog/2026/10/07/arin-58-policies/",
-    "description": "Prepare for the upcoming meeting with this look at the Draft Policies on the agenda at ARIN 58, taking place 22-23 October in Miami, Florida, and online.",
-    "pubDate": "2026-10-07T13:00:00.000Z",
     "source": "ARIN",
     "sourceIcon": "🌎"
   },
