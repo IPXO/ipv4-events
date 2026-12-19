@@ -1,5 +1,45 @@
 [
   {
+    "title": "GNSO Council Backs Checks on Domains Linked to DNS Abuse",
+    "link": "https://circleid.com/posts/gnso&#45;council&#45;backs&#45;checks&#45;on&#45;domains&#45;linked&#45;to&#45;dns&#45;abuse",
+    "description": "ICANN's GNSO Council has approved recommendations requiring registrars to investigate domains associated with known DNS abuse, while leaving questions about how to measure false positives and wrongful suspensions unresolved.",
+    "pubDate": "2026-12-18T21:19:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Google Appeals Belgian DNS Blocking Order but Keeps 8.8.8.8 Online",
+    "link": "https://circleid.com/posts/google&#45;appeals&#45;belgian&#45;dns&#45;blocking&#45;order&#45;but&#45;keeps&#45;8.8.8.8&#45;online",
+    "description": "Google says it can comply with a Belgian court order targeting unauthorized football streams while pursuing an appeal. Cloudflare and Cisco have opted to withdraw their public DNS services, potentially affecting nearly one in 10 Belgian Internet users.",
+    "pubDate": "2026-12-18T17:03:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Bill C-22: Canada Is Off on Vacation and Has Left the Keys Under the Doormat",
+    "link": "https://circleid.com/posts/bill&#45;c&#45;22&#45;canada&#45;leaves&#45;the&#45;keys&#45;under&#45;the&#45;doormat",
+    "description": "With Bill C-22 now law, Windscribe is leaving Canada and Proton is reconsidering its server presence. A cybercrime investigator argues that expanded lawful access could undermine the very security Canadians need.",
+    "pubDate": "2026-12-18T16:52:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Observing BGP during an RPKI outage",
+    "link": "https://labs.ripe.net/author/ties/",
+    "description": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+    "pubDate": "2026-12-18T16:45:08.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "The RIPE Chair Team Reports - December 2026",
+    "link": "https://labs.ripe.net/author/mirjam_kuhne/the-ripe-chair-team-reports-december-2026/",
+    "description": "As an eventful 2026 draws to a close, the RIPE Chair Team shares a few updates on current policy proposals, community activities and preparations for RIPE 94.",
+    "pubDate": "2026-12-18T09:59:18.000Z",
+    "source": "RIPE Labs",
+    "sourceIcon": "🌍"
+  },
+  {
     "title": "When does a small GPU cluster need RDMA? RoCE on a single switch",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "Guest Post: When an AI model outgrows a single GPU server, adding a high-performance network isn’t necessarily the first step. Understanding how the model is split, measuring its performance, and scaling progressively can help you decide when standard Ethernet is enough and when …",
@@ -96,22 +136,6 @@
     "sourceIcon": "🔵"
   },
   {
-    "title": "Domain Extension Crazes: How Trends and Current Events Shape the Market",
-    "link": "https://circleid.com/posts/domain&#45;extension&#45;crazes&#45;how&#45;trends&#45;and&#45;current&#45;events&#45;shape&#45;the&#45;market",
-    "description": "Slovenia's .si is attracting speculation as interest in super intelligence grows. The histories of .ai, .io and .xyz illustrate how market trends can drive domain registrations without guaranteeing lasting adoption.",
-    "pubDate": "2026-12-16T18:47:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Accelerating Responsibly Into Cryptography&#8217;s Next Half Century",
-    "link": "https://circleid.com/posts/accelerating&#45;responsibly&#45;into&#45;cryptographys&#45;next&#45;half&#45;century",
-    "description": "Recent AI-driven advances in cryptographic problem-solving may accelerate next-generation and post-quantum cryptography timelines, but cryptographic resilience still demands continuous improvement, algorithm diversity and engagement with industry standards to address diverse emer…",
-    "pubDate": "2026-12-16T18:31:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "How Safe Are Our Organisations from US Sanctions?",
     "link": "https://labs.ripe.net/author/timo-hilbrink/how-safe-are-our-organisations-from-us-sanctions/",
     "description": "In August, US sanctions against an Italian service provider took autistici.org out of the DNS. At RIPE 93, I asked whether those of us who depend on domains like .org and .net are prepared for something like this.",
@@ -166,14 +190,6 @@
     "pubDate": "2026-12-15T22:41:11.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
-  },
-  {
-    "title": "Cloudflare to Build Dedicated CPU Infrastructure for AI Company in $8.6 Billion-Plus Deal",
-    "link": "https://circleid.com/posts/cloudflare&#45;to&#45;build&#45;dedicated&#45;cpu&#45;infrastructure&#45;for&#45;ai&#45;company&#45;in&#45;8.6&#45;billion&#45;plus&#45;deal",
-    "description": "Cloudflare plans to invest $2.3 billion in dedicated computing infrastructure for an unnamed US AI company, moving beyond its traditional shared-network model while assuming substantial delivery obligations and customer concentration risk.",
-    "pubDate": "2026-12-15T16:08:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "Launch of the IETF Community Survey 2026",
@@ -272,14 +288,6 @@
     "sourceIcon": "☁️"
   },
   {
-    "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
-    "link": "https://one.one.one.one/",
-    "description": "On January 9, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Inter…",
-    "pubDate": "2026-12-10T10:00:00.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
     "title": "[Podcast] Rolling the root key: What happened",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "Geoff Huston discusses what actually happened in the October KSK roll, as seen by the APNIC Labs measurement system.",
@@ -364,14 +372,6 @@
     "link": "https://labs.ripe.net/author/kathleen_moriarty/changing-responsibility-for-iot-and-device-security/",
     "description": "A shop owner buying a new fridge shouldn’t need to be an expert in Internet security. After a series of attacks on supermarket refrigeration systems in Europe, Kathleen Moriarty looks at what manufacturers can do to make connected devices secure by default.",
     "pubDate": "2026-12-02T12:36:55.000Z",
-    "source": "RIPE Labs",
-    "sourceIcon": "🌍"
-  },
-  {
-    "title": "A Meshtastic–MeshCore Bridge at RIPE 93: What I Built, What It Measured, and What It Didn’t",
-    "link": "https://labs.ripe.net/author/fernandodpr/a-meshtasticmeshcore-bridge-at-ripe-93-what-i-built-what-it-measured-and-what-it-didnt/",
-    "description": "There’s something in the air at RIPE Meetings. A small experiment in Sofia set out to connect two radio chat networks and ended up giving us a snapshot of the traffic one radio could hear from the meeting venue.",
-    "pubDate": "2026-12-02T10:54:41.000Z",
     "source": "RIPE Labs",
     "sourceIcon": "🌍"
   },
