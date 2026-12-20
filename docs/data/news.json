@@ -1,5 +1,13 @@
 [
   {
+    "title": "The Closed Circle of Internet Governance: Who Really Speaks for the Multistakeholder Model?",
+    "link": "https://circleid.com/posts/the&#45;closed&#45;circle&#45;of&#45;internet&#45;governance&#45;who&#45;really&#45;speaks&#45;for&#45;the&#45;multistakeholder&#45;model",
+    "description": "Leadership concentration across Internet governance institutions raises questions about representation, transparency and access to decision-making. A public leadership register, term limits and open nomination processes could help strengthen the multistakeholder model.",
+    "pubDate": "2026-12-19T17:15:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
     "title": "GNSO Council Backs Checks on Domains Linked to DNS Abuse",
     "link": "https://circleid.com/posts/gnso&#45;council&#45;backs&#45;checks&#45;on&#45;domains&#45;linked&#45;to&#45;dns&#45;abuse",
     "description": "ICANN's GNSO Council has approved recommendations requiring registrars to investigate domains associated with known DNS abuse, while leaving questions about how to measure false positives and wrongful suspensions unresolved.",
@@ -124,14 +132,6 @@
     "link": "https://circleid.com/posts/google&#45;agrees&#45;to&#45;1&#45;billion&#45;ftc&#45;settlement&#45;will&#45;let&#45;schools&#45;and&#45;parents&#45;turn&#45;off&#45;ai&#45;in&#45;search",
     "description": "Google would pay a record $1 billion to settle FTC allegations that it enabled Gemini for children without adequate consent, while giving schools and parents the ability to disable AI features in Search.",
     "pubDate": "2026-12-16T20:11:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "An Open Letter to the Chief of the UK Secret Intelligence Service re: Regulating AI",
-    "link": "https://circleid.com/posts/an&#45;open&#45;letter&#45;to&#45;the&#45;chief&#45;of&#45;the&#45;uk&#45;secret&#45;intelligence&#45;service&#45;re&#45;regulating&#45;ai",
-    "description": "Responding to MI6 Chief Blaise Metreweli's call for stronger AI safeguards, Bruce Levinson proposes a two-track regulatory framework combining technical standards and government oversight to protect national security while preserving innovation and economic competitiveness.",
-    "pubDate": "2026-12-16T19:13:00.000Z",
     "source": "CircleID",
     "sourceIcon": "🔵"
   },
