@@ -1,5 +1,37 @@
 [
   {
+    "title": "Does your Internet speed depend on who you are?",
+    "link": "https://blog.apnic.net/category/policy/",
+    "description": "Guest Post: The Internet now underpins how people communicate, work, learn, and access basic services, which is exactly why it matters when broadband quality falls short. Yet most conversations about the digital divide happen at a scale too coarse to be useful.",
+    "pubDate": "2026-12-21T00:01:02.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "Digital Sovereignty and Internet Fragmentation Take Center Stage at IGF 2026",
+    "link": "https://circleid.com/posts/digital&#45;sovereignty&#45;and&#45;internet&#45;fragmentation&#45;take&#45;center&#45;stage&#45;at&#45;igf&#45;2026",
+    "description": "The first Internet Governance Forum since gaining permanent UN status raised concerns over Internet fragmentation, the funding of critical open infrastructure, and AI's impact on human rights. Public consultation continues through January 17.",
+    "pubDate": "2026-12-20T15:46:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": ".com Sales Hit a Record While .ai Volume Fell 82%: How to Read the Numbers",
+    "link": "https://circleid.com/posts/.com&#45;sales&#45;hit&#45;a&#45;record&#45;while&#45;.ai&#45;volume&#45;fell&#45;82&#45;how&#45;to&#45;read&#45;the&#45;numbers",
+    "description": "Escrow.com's record quarter for .com domains and sharp decline in .ai sales illustrate how exceptional transactions, quarterly comparisons, and the distinction between sales volume and individual prices can shape perceptions of the domain aftermarket.",
+    "pubDate": "2026-12-20T15:19:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "GNSO Council Backs Mandatory Checks on Domains Linked to DNS Abuse",
+    "link": "https://circleid.com/posts/gnso&#45;council&#45;backs&#45;mandatory&#45;checks&#45;on&#45;domains&#45;linked&#45;to&#45;dns&#45;abuse",
+    "description": "Registrars would have to investigate related domain registrations when they uncover actionable evidence of DNS abuse. The proposal awaits ICANN Board approval, with concerns remaining over how to measure wrongful suspensions.",
+    "pubDate": "2026-12-20T15:14:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
     "title": "The Closed Circle of Internet Governance: Who Really Speaks for the Multistakeholder Model?",
     "link": "https://circleid.com/posts/the&#45;closed&#45;circle&#45;of&#45;internet&#45;governance&#45;who&#45;really&#45;speaks&#45;for&#45;the&#45;multistakeholder&#45;model",
     "description": "Leadership concentration across Internet governance institutions raises questions about representation, transparency and access to decision-making. A public leadership register, term limits and open nomination processes could help strengthen the multistakeholder model.",
@@ -88,14 +120,6 @@
     "sourceIcon": "🔵"
   },
   {
-    "title": "Does DMARC p=reject Improve Deliverability?",
-    "link": "https://circleid.com/posts/does&#45;dmarc&#45;preject&#45;improve&#45;deliverability",
-    "description": "A DMARC reject policy may offer no direct advantage in inbox placement, but it can help protect sender reputation by preventing spoofed email from triggering spam complaints, blocklist listings, and erosion of recipient trust.",
-    "pubDate": "2026-12-17T14:06:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "ARIN Bits: December 2026",
     "link": "https://www.arin.net/blog/2026/12/17/arin-bits-dec-2026/",
     "description": "As 2026 draws to a close, we’re rounding up the final quarter’s key updates, from newly elected volunteers and new BGP tools in ARIN Online to ARIN 58 highlights, 2027 fee changes, and upcoming chances to get involved.",
@@ -118,22 +142,6 @@
     "pubDate": "2026-12-17T04:03:56.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
-  },
-  {
-    "title": "ICANN Seeks Candidates for Nine Leadership Positions in 2027",
-    "link": "https://circleid.com/posts/icann&#45;seeks&#45;candidates&#45;for&#45;nine&#45;leadership&#45;positions&#45;in&#45;2027",
-    "description": "ICANN's Nominating Committee seeks candidates for nine leadership positions spanning its Board, policy councils and At-Large Advisory Committee, offering opportunities to shape Internet governance and domain name policy.",
-    "pubDate": "2026-12-17T00:52:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Google Agrees to $1 Billion FTC Settlement, Will Let Schools and Parents Turn Off AI in Search",
-    "link": "https://circleid.com/posts/google&#45;agrees&#45;to&#45;1&#45;billion&#45;ftc&#45;settlement&#45;will&#45;let&#45;schools&#45;and&#45;parents&#45;turn&#45;off&#45;ai&#45;in&#45;search",
-    "description": "Google would pay a record $1 billion to settle FTC allegations that it enabled Gemini for children without adequate consent, while giving schools and parents the ability to disable AI features in Search.",
-    "pubDate": "2026-12-16T20:11:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "How Safe Are Our Organisations from US Sanctions?",
@@ -326,14 +334,6 @@
     "pubDate": "2026-12-08T11:11:02.000Z",
     "source": "RIPE Labs",
     "sourceIcon": "🌍"
-  },
-  {
-    "title": "Network Time at IETF 127",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "Some Network Time Protocol (NTP) highlights from IETF 127, ranging from bootstrapping problems and the last call for NTPv5, to the 2036 rollover and time in deep space.",
-    "pubDate": "2026-12-07T23:56:14.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
   },
   {
     "title": "Introducing Registry Check: A Simpler Way to Keep Registry Information Accurate",
