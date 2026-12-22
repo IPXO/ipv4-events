@@ -1,5 +1,61 @@
 [
   {
+    "title": "ICANN Rethinks DNS Root Signing Algorithm and Timeline as Quantum Concerns Grow",
+    "link": "https://circleid.com/posts/icann&#45;rethinks&#45;dns&#45;root&#45;signing&#45;algorithm&#45;and&#45;timeline&#45;as&#45;quantum&#45;concerns&#45;grow",
+    "description": "ICANN is reassessing plans to adopt elliptic curve cryptography for the DNS root zone, as the proposed algorithm would remain vulnerable to quantum computing and require a subsequent transition to quantum-resistant cryptography.",
+    "pubDate": "2026-12-22T01:55:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "CyberDakait’s Fake Card Protection Scam Hits Indian Banks",
+    "link": "https://circleid.com/posts/cyberdakaits&#45;fake&#45;card&#45;protection&#45;scam&#45;hits&#45;indian&#45;banks",
+    "description": "An investigation into CyberDakait's Android banking malware campaign uncovered hundreds of connected domains, 15 additional malicious indicators, and 72 IP addresses potentially belonging to victims of the scam targeting Indian bank customers.",
+    "pubDate": "2026-12-21T15:57:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Half of Top Dutch Domains Use DNSSEC, Compared With One in Six in France and One in Twenty in Germany",
+    "link": "https://circleid.com/posts/half&#45;of&#45;top&#45;dutch&#45;domains&#45;use&#45;dnssec&#45;compared&#45;with&#45;france&#45;germany",
+    "description": "A study of more than 52,000 domains across the Netherlands, France and Germany reveals striking differences in DNSSEC adoption, suggesting that hosting providers' default settings and registry incentives may influence deployment.",
+    "pubDate": "2026-12-21T15:22:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "ICANN Selects Interisle to Assess Name Collision Risks in 2026 New gTLD Round",
+    "link": "https://circleid.com/posts/icann&#45;selects&#45;interisle&#45;to&#45;assess&#45;name&#45;collision&#45;risks&#45;in&#45;2026&#45;new&#45;gtld&#45;round",
+    "description": "Interisle will assess every proposed top-level domain for potential conflicts with names used on private networks. Applications classified as high risk will be put on hold pending approval and implementation of mitigation measures.",
+    "pubDate": "2026-12-21T15:08:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "More Than One in Four Websites Hosted in China Still Lack HTTPS by Default",
+    "link": "https://circleid.com/posts/more&#45;than&#45;one&#45;in&#45;four&#45;websites&#45;hosted&#45;in&#45;china&#45;still&#45;lack&#45;https&#45;by&#45;default",
+    "description": "China trails the global average for default HTTPS adoption by 18.6 percentage points. Historical search engine policies, legacy infrastructure, and incomplete encryption deployments help explain the disparity as Chrome tightens security warnings.",
+    "pubDate": "2026-12-21T14:37:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Introducing global rate limiting",
+    "link": "https://blog.cloudflare.com/ddos-threat-report-2025-q4",
+    "description": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+    "pubDate": "2026-12-21T14:00:00.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "IETF 127 post-meeting survey: what we heard",
+    "link": "http://www.ietf.org/blog/ietf127-survey/",
+    "description": "The IETF 127 meeting, hosted by Verisign, took place in San Francisco and online from 14 to 20 November 2026. As we do after every meeting, we asked participants to tell us what worked well, what could have gone smoother, and what we should keep in mind for future meetings.",
+    "pubDate": "2026-12-21T09:00:00.000Z",
+    "source": "IETF",
+    "sourceIcon": "📋"
+  },
+  {
     "title": "Does your Internet speed depend on who you are?",
     "link": "https://blog.apnic.net/category/policy/",
     "description": "Guest Post: The Internet now underpins how people communicate, work, learn, and access basic services, which is exactly why it matters when broadband quality falls short. Yet most conversations about the digital divide happen at a scale too coarse to be useful.",
@@ -48,22 +104,6 @@
     "sourceIcon": "🔵"
   },
   {
-    "title": "Google Appeals Belgian DNS Blocking Order but Keeps 8.8.8.8 Online",
-    "link": "https://circleid.com/posts/google&#45;appeals&#45;belgian&#45;dns&#45;blocking&#45;order&#45;but&#45;keeps&#45;8.8.8.8&#45;online",
-    "description": "Google says it can comply with a Belgian court order targeting unauthorized football streams while pursuing an appeal. Cloudflare and Cisco have opted to withdraw their public DNS services, potentially affecting nearly one in 10 Belgian Internet users.",
-    "pubDate": "2026-12-18T17:03:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Bill C-22: Canada Is Off on Vacation and Has Left the Keys Under the Doormat",
-    "link": "https://circleid.com/posts/bill&#45;c&#45;22&#45;canada&#45;leaves&#45;the&#45;keys&#45;under&#45;the&#45;doormat",
-    "description": "With Bill C-22 now law, Windscribe is leaving Canada and Proton is reconsidering its server presence. A cybercrime investigator argues that expanded lawful access could undermine the very security Canadians need.",
-    "pubDate": "2026-12-18T16:52:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "Observing BGP during an RPKI outage",
     "link": "https://labs.ripe.net/author/ties/",
     "description": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
@@ -94,30 +134,6 @@
     "pubDate": "2026-12-18T00:30:00.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
-  },
-  {
-    "title": "Montenegro Requires Identity Checks for .me Registrants and 25 Years of Data Retention",
-    "link": "https://circleid.com/posts/montenegro&#45;requires&#45;identity&#45;checks&#45;for&#45;.me&#45;registrants&#45;and&#45;25&#45;years&#45;of&#45;data&#45;retention",
-    "description": "Montenegro's .me registry and registrars must verify registrants' identities, conduct annual compliance checks, and retain personal data for 25 years after registration rights end. Authorities can obtain records within 72 hours of a justified request.",
-    "pubDate": "2026-12-17T15:06:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "CSuite Phishing and RMM Abuse Target the US and the EU",
-    "link": "https://circleid.com/posts/csuite&#45;phishing&#45;and&#45;rmm&#45;abuse&#45;target&#45;the&#45;us&#45;and&#45;the&#45;eu",
-    "description": "A DNS investigation into CSuite's phishing and remote-access campaigns uncovered 56 additional malicious IP addresses and found that 24 domains had been flagged as malicious up to 297 days before researchers identified them.",
-    "pubDate": "2026-12-17T14:51:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "When the Registrar Falls: Nameserver Authority Is Security-Critical",
-    "link": "https://circleid.com/posts/when&#45;the&#45;registrar&#45;falls&#45;nameserver&#45;authority&#45;is&#45;security&#45;critical",
-    "description": "The breach at Dominios.pt highlights how unauthorized nameserver changes could redirect an organization's web and email traffic without compromising its servers, underscoring the need to protect registrar accounts as privileged infrastructure accounts.",
-    "pubDate": "2026-12-17T14:22:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "ARIN Bits: December 2026",
@@ -284,14 +300,6 @@
     "link": "https://developers.cloudflare.com/artifacts/",
     "description": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
     "pubDate": "2026-12-10T14:02:57.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
-    "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-    "link": "https://blog.cloudflare.com/cloudflare-acquires-kivera",
-    "description": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
-    "pubDate": "2026-12-10T14:00:00.000Z",
     "source": "Cloudflare",
     "sourceIcon": "☁️"
   },
@@ -470,13 +478,5 @@
     "pubDate": "2026-10-09T12:00:00.000Z",
     "source": "ARIN",
     "sourceIcon": "🌎"
-  },
-  {
-    "title": "New features for RFC-Editor.org",
-    "link": "http://www.ietf.org/blog/rfc-editororg-update-202609/",
-    "description": "New features implemented on RFC-Editor.org aim to make the site more useful and engaging for RFC consumers.",
-    "pubDate": "2026-09-30T19:35:00.000Z",
-    "source": "IETF",
-    "sourceIcon": "📋"
   }
 ]
