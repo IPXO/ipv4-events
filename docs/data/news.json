@@ -1,5 +1,69 @@
 [
   {
+    "title": "Three of the best: &#8216;How to…&#8217;",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "Not every post needs to change how you think about the Internet. Some just help you get the job done. These three are practical guides worth keeping close at hand.",
+    "pubDate": "2026-12-22T22:45:00.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "Introducing Autonomous WAF: The attack is in the pattern",
+    "link": "https://developers.cloudflare.com/waf/managed-rules/",
+    "description": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature o…",
+    "pubDate": "2026-12-22T20:50:57.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "Starlink Says Latest Satellite Launch Will Add Up to 24 Tbps of Network Capacity",
+    "link": "https://circleid.com/posts/starlink&#45;says&#45;latest&#45;satellite&#45;launch&#45;will&#45;add&#45;up&#45;to&#45;24&#45;tbps&#45;of&#45;network&#45;capacity",
+    "description": "SpaceX has deployed 24 third-generation Starlink satellites, each offering roughly ten times the downlink capacity of its predecessor, according to the company. The deployment brings the total number of V3 satellites launched to 76.",
+    "pubDate": "2026-12-22T19:39:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Nearly Two-Thirds of the Clone-Shop Domains We Checked Have Left .shop, Many Apparently in Batches",
+    "link": "https://circleid.com/posts/nearly&#45;two&#45;thirds&#45;of&#45;the&#45;clone&#45;shop&#45;domains&#45;we&#45;checked&#45;have&#45;left&#45;.shop&#45;many&#45;apparently&#45;in&#45;batches",
+    "description": "A study of 25,606 .shop domains linked to a clone-shop network found that 65% had disappeared from the DNS. Registration records suggest the registry and at least one registrar acted in batches.",
+    "pubDate": "2026-12-22T19:13:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "How we built UDP flood protection for Cloudflare Realtime",
+    "link": "https://www.cloudflare.com/products/realtime/",
+    "description": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+    "pubDate": "2026-12-22T18:28:16.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+    "link": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators",
+    "description": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+    "pubDate": "2026-12-22T17:10:18.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "Who Sent That Command? How Siemens S7 and Modbus Traffic Can Reveal Industrial Cyberattacks",
+    "link": "https://circleid.com/posts/detecting&#45;dash&#45;industrial&#45;dash&#45;cyberattacks&#45;dash&#45;siemens&#45;dash&#45;s7&#45;dash&#45;modbus",
+    "description": "Conventional network logs can obscure commands that alter industrial equipment. Examining Siemens S7 and Modbus traffic alongside maintenance records can help operators identify suspicious activity, even when it originates from familiar machines.",
+    "pubDate": "2026-12-22T16:34:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "ITU PP-26: Outcomes for the Internet technical community",
+    "link": "https://blog.apnic.net/category/policy/",
+    "description": "PP-26 recognized RIRs and multistakeholder participation more strongly. APNIC helped shape the IPv6 negotiations, keeping current technical roles in place while building closer ties with governments.",
+    "pubDate": "2026-12-22T07:35:16.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
     "title": "ICANN Rethinks DNS Root Signing Algorithm and Timeline as Quantum Concerns Grow",
     "link": "https://circleid.com/posts/icann&#45;rethinks&#45;dns&#45;root&#45;signing&#45;algorithm&#45;and&#45;timeline&#45;as&#45;quantum&#45;concerns&#45;grow",
     "description": "ICANN is reassessing plans to adopt elliptic curve cryptography for the DNS root zone, as the proposed algorithm would remain vulnerable to quantum computing and require a subsequent transition to quantum-resistant cryptography.",
@@ -76,30 +140,6 @@
     "link": "https://circleid.com/posts/.com&#45;sales&#45;hit&#45;a&#45;record&#45;while&#45;.ai&#45;volume&#45;fell&#45;82&#45;how&#45;to&#45;read&#45;the&#45;numbers",
     "description": "Escrow.com's record quarter for .com domains and sharp decline in .ai sales illustrate how exceptional transactions, quarterly comparisons, and the distinction between sales volume and individual prices can shape perceptions of the domain aftermarket.",
     "pubDate": "2026-12-20T15:19:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "GNSO Council Backs Mandatory Checks on Domains Linked to DNS Abuse",
-    "link": "https://circleid.com/posts/gnso&#45;council&#45;backs&#45;mandatory&#45;checks&#45;on&#45;domains&#45;linked&#45;to&#45;dns&#45;abuse",
-    "description": "Registrars would have to investigate related domain registrations when they uncover actionable evidence of DNS abuse. The proposal awaits ICANN Board approval, with concerns remaining over how to measure wrongful suspensions.",
-    "pubDate": "2026-12-20T15:14:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "The Closed Circle of Internet Governance: Who Really Speaks for the Multistakeholder Model?",
-    "link": "https://circleid.com/posts/the&#45;closed&#45;circle&#45;of&#45;internet&#45;governance&#45;who&#45;really&#45;speaks&#45;for&#45;the&#45;multistakeholder&#45;model",
-    "description": "Leadership concentration across Internet governance institutions raises questions about representation, transparency and access to decision-making. A public leadership register, term limits and open nomination processes could help strengthen the multistakeholder model.",
-    "pubDate": "2026-12-19T17:15:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "GNSO Council Backs Checks on Domains Linked to DNS Abuse",
-    "link": "https://circleid.com/posts/gnso&#45;council&#45;backs&#45;checks&#45;on&#45;domains&#45;linked&#45;to&#45;dns&#45;abuse",
-    "description": "ICANN's GNSO Council has approved recommendations requiring registrars to investigate domains associated with known DNS abuse, while leaving questions about how to measure false positives and wrongful suspensions unresolved.",
-    "pubDate": "2026-12-18T21:19:00.000Z",
     "source": "CircleID",
     "sourceIcon": "🔵"
   },
@@ -272,42 +312,10 @@
     "sourceIcon": "🌏"
   },
   {
-    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-    "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-    "description": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
-    "pubDate": "2026-12-11T15:59:41.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
-    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-    "link": "https://blog.cloudflare.com/cloudflares-most-efficient-ai-inference-engine",
-    "description": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
-    "pubDate": "2026-12-11T14:00:00.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
     "title": "Almost 30 years since Tonga&#8217;s first ping",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "In January 1997, Tonga sent its first successful ping over a newly commissioned 64kbps VSAT link. Eric Gullicshen recalls the deployment and the networking landscape that surrounded this milestone in Tonga’s Internet history.",
     "pubDate": "2026-12-11T03:15:13.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
-  },
-  {
-    "title": "What we learned from scaling Git to 40 million repos in 3 months",
-    "link": "https://developers.cloudflare.com/artifacts/",
-    "description": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
-    "pubDate": "2026-12-10T14:02:57.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
-    "title": "[Podcast] Rolling the root key: What happened",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "Geoff Huston discusses what actually happened in the October KSK roll, as seen by the APNIC Labs measurement system.",
-    "pubDate": "2026-12-10T05:36:24.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
   },
@@ -318,14 +326,6 @@
     "pubDate": "2026-12-09T14:00:37.000Z",
     "source": "RIPE Labs",
     "sourceIcon": "🌍"
-  },
-  {
-    "title": "What South Korea&#8217;s PQC pilots could teach Asia Pacific operators about QUIC",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "Guest Post: South Korea is testing post-quantum cryptography on live infrastructure, offering valuable lessons for network operators across the Asia Pacific region. For QUIC deployments, larger post-quantum handshakes could expose problems with load balancers, firewalls, and HTTP…",
-    "pubDate": "2026-12-09T03:34:01.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
   },
   {
     "title": "What I Learned as an ARIN Fellow",
