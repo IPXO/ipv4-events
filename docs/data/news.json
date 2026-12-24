@@ -1,5 +1,53 @@
 [
   {
+    "title": "DNSSEC with ECDSA P-384",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "We conducted tests in parallel of end-user support of DNSSEC using ECDSA P-256 and P-384. The pool of users who use DNS infrastructure that can validate digital signatures signed using ECDSA P-384 is large enough to support DNSSEC signing using this algorithm.",
+    "pubDate": "2026-12-23T23:17:48.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "Three of the best: Security",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "Security advice is everywhere. Evidence is harder to find. These three posts bring data: One measures attacks against APNIC's own sensors; one finds a new amplification vector; and one shows how far an attacker can get inside a trusted network.",
+    "pubDate": "2026-12-23T22:45:00.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "Building the agentic AI framework",
+    "link": "http://www.ietf.org/blog/agentproto-wg/",
+    "description": "AI agents are increasingly working together, and several of us at IETF are trying to build the standards that will let them do that safely. One of the key efforts is the recently formed agentproto working group, which grew out of the side meeting held at IETF 124 in Montreal and …",
+    "pubDate": "2026-12-23T20:49:00.000Z",
+    "source": "IETF",
+    "sourceIcon": "📋"
+  },
+  {
+    "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+    "link": "https://blog.cloudflare.com/workers-ai-large-models/",
+    "description": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+    "pubDate": "2026-12-23T20:11:04.000Z",
+    "source": "Cloudflare",
+    "sourceIcon": "☁️"
+  },
+  {
+    "title": "When Hackers Start Delegating to AI",
+    "link": "https://circleid.com/posts/when&#45;hackers&#45;start&#45;delegating&#45;to&#45;ai",
+    "description": "As AI accelerates cyberattacks, a domain registrar operator proposes testing whether AI-generated shift handovers can help defenders identify outdated customer approvals and prevent unauthorized DNS changes without disrupting legitimate services.",
+    "pubDate": "2026-12-23T19:06:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Pierre, What Exactly Did ICANN Produce?",
+    "link": "https://circleid.com/posts/pierre&#45;what&#45;exactly&#45;did&#45;icann&#45;produce",
+    "description": "ICANN helped finance Smart Africa's Internet Governance Blueprint. Contrasting accounts of its role raise questions about institutional neutrality, AFRINIC's independence and whether its members could reject the proposed reforms.",
+    "pubDate": "2026-12-23T18:55:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
     "title": "Three of the best: &#8216;How to…&#8217;",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "Not every post needs to change how you think about the Internet. Some just help you get the job done. These three are practical guides worth keeping close at hand.",
@@ -126,22 +174,6 @@
     "pubDate": "2026-12-21T00:01:02.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
-  },
-  {
-    "title": "Digital Sovereignty and Internet Fragmentation Take Center Stage at IGF 2026",
-    "link": "https://circleid.com/posts/digital&#45;sovereignty&#45;and&#45;internet&#45;fragmentation&#45;take&#45;center&#45;stage&#45;at&#45;igf&#45;2026",
-    "description": "The first Internet Governance Forum since gaining permanent UN status raised concerns over Internet fragmentation, the funding of critical open infrastructure, and AI's impact on human rights. Public consultation continues through January 17.",
-    "pubDate": "2026-12-20T15:46:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": ".com Sales Hit a Record While .ai Volume Fell 82%: How to Read the Numbers",
-    "link": "https://circleid.com/posts/.com&#45;sales&#45;hit&#45;a&#45;record&#45;while&#45;.ai&#45;volume&#45;fell&#45;82&#45;how&#45;to&#45;read&#45;the&#45;numbers",
-    "description": "Escrow.com's record quarter for .com domains and sharp decline in .ai sales illustrate how exceptional transactions, quarterly comparisons, and the distinction between sales volume and individual prices can shape perceptions of the domain aftermarket.",
-    "pubDate": "2026-12-20T15:19:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "Observing BGP during an RPKI outage",
@@ -296,30 +328,6 @@
     "sourceIcon": "🌍"
   },
   {
-    "title": "Programmable Flow Protection is now generally available",
-    "link": "https://www.cloudflare.com/learning/ddos/udp-flood-ddos-attack/",
-    "description": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
-    "pubDate": "2026-12-14T14:00:00.000Z",
-    "source": "Cloudflare",
-    "sourceIcon": "☁️"
-  },
-  {
-    "title": "Big, dumb networking",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "AI training networks are pushing the limits of speed and reliability by moving complexity out of network switches and into connected devices. Building big, dumb networks may work for AI training but does it suit other applications?",
-    "pubDate": "2026-12-14T04:27:24.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
-  },
-  {
-    "title": "Almost 30 years since Tonga&#8217;s first ping",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "In January 1997, Tonga sent its first successful ping over a newly commissioned 64kbps VSAT link. Eric Gullicshen recalls the deployment and the networking landscape that surrounded this milestone in Tonga’s Internet history.",
-    "pubDate": "2026-12-11T03:15:13.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
-  },
-  {
     "title": "Engineering for Continuity in RPKI Certification",
     "link": "https://labs.ripe.net/author/job/engineering-for-continuity-in-rpki-certification/",
     "description": "On 18 November 2026 the RIPE NCC published a renewed RPKI Trust Anchor certificate before the start of its usability period. Some validators fell back to a previously fetched, still-valid certificate. Others rejected the entire RIPE NCC RPKI hierarchy. We describe what happened a…",
@@ -428,14 +436,6 @@
     "link": "http://www.ietf.org/blog/ietf-administration-llc-2027-draft-budget/",
     "description": "The IETF Administration LLC has prepared its draft budget for 2027 and now seeks community feedback.",
     "pubDate": "2026-11-10T00:00:00.000Z",
-    "source": "IETF",
-    "sourceIcon": "📋"
-  },
-  {
-    "title": "Suggested IETF 127 Sessions for Getting Familiar with New Topics",
-    "link": "http://www.ietf.org/blog/ietf127-new-topics/",
-    "description": "These IETF 127 meeting sessions are likely to include discussions and proposals that are accessible to a broad range of Internet technologists whether they are new to the IETF or long-time participants.",
-    "pubDate": "2026-10-30T10:44:00.000Z",
     "source": "IETF",
     "sourceIcon": "📋"
   },
