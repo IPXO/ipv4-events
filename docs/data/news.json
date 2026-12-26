@@ -1,5 +1,37 @@
 [
   {
+    "title": "Environmental Groups Ask FCC to Reverse Conditional Approval of SpaceX’s Million-Satellite Data Center Network",
+    "link": "https://circleid.com/posts/environmental&#45;groups&#45;ask&#45;fcc&#45;to&#45;reverse&#45;conditional&#45;approval&#45;of&#45;spacexs&#45;million&#45;satellite&#45;data&#45;center&#45;network",
+    "description": "Three environmental groups are challenging the FCC's conditional authorization of SpaceX's proposed orbital data centers, arguing that regulators inadequately assessed the cumulative effects of satellite launches, atmospheric reentry and interference with astronomy.",
+    "pubDate": "2026-12-25T16:40:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Stronger DNSSEC Signatures Could Leave Millions of Users With Less Protection",
+    "link": "https://circleid.com/posts/stronger&#45;dnssec&#45;signatures&#45;could&#45;leave&#45;millions&#45;of&#45;users&#45;with&#45;less&#45;protection",
+    "description": "Geoff Huston's study of 160 million DNSSEC measurements finds nearly equal global support for two signing algorithms, but substantial differences across individual networks could complicate the adoption of stronger signatures.",
+    "pubDate": "2026-12-25T16:29:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Can AI Transform Healthcare Without Widening Inequality? A Perspective From Ghana",
+    "link": "https://circleid.com/posts/can&#45;ai&#45;transform&#45;healthcare&#45;without&#45;widening&#45;inequality&#45;a&#45;perspective&#45;from&#45;ghana",
+    "description": "As Ghana explores AI in healthcare, uneven Internet connectivity, patient privacy concerns and gaps in institutional capacity raise questions about whether its healthcare system is ready to deploy these technologies responsibly and equitably.",
+    "pubDate": "2026-12-25T16:03:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Why Taiwan Needs More Than Subsidies to Speed Up Subsea Cable Repairs",
+    "link": "https://circleid.com/posts/why&#45;taiwan&#45;needs&#45;more&#45;than&#45;subsidies&#45;to&#45;speed&#45;up&#45;subsea&#45;cable&#45;repairs",
+    "description": "Taiwan offers financial incentives for faster subsea cable repairs, but operators still depend on shared regional vessels. Standby contracts, specialized crew training and closer regional cooperation could help narrow the gap in national preparedness.",
+    "pubDate": "2026-12-25T15:50:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
     "title": "DNSSEC with ECDSA P-384",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "We conducted tests in parallel of end-user support of DNSSEC using ECDSA P-256 and P-384. The pool of users who use DNS infrastructure that can validate digital signatures signed using ECDSA P-384 is large enough to support DNSSEC signing using this algorithm.",
@@ -116,38 +148,6 @@
     "link": "https://circleid.com/posts/icann&#45;rethinks&#45;dns&#45;root&#45;signing&#45;algorithm&#45;and&#45;timeline&#45;as&#45;quantum&#45;concerns&#45;grow",
     "description": "ICANN is reassessing plans to adopt elliptic curve cryptography for the DNS root zone, as the proposed algorithm would remain vulnerable to quantum computing and require a subsequent transition to quantum-resistant cryptography.",
     "pubDate": "2026-12-22T01:55:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "CyberDakait’s Fake Card Protection Scam Hits Indian Banks",
-    "link": "https://circleid.com/posts/cyberdakaits&#45;fake&#45;card&#45;protection&#45;scam&#45;hits&#45;indian&#45;banks",
-    "description": "An investigation into CyberDakait's Android banking malware campaign uncovered hundreds of connected domains, 15 additional malicious indicators, and 72 IP addresses potentially belonging to victims of the scam targeting Indian bank customers.",
-    "pubDate": "2026-12-21T15:57:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Half of Top Dutch Domains Use DNSSEC, Compared With One in Six in France and One in Twenty in Germany",
-    "link": "https://circleid.com/posts/half&#45;of&#45;top&#45;dutch&#45;domains&#45;use&#45;dnssec&#45;compared&#45;with&#45;france&#45;germany",
-    "description": "A study of more than 52,000 domains across the Netherlands, France and Germany reveals striking differences in DNSSEC adoption, suggesting that hosting providers' default settings and registry incentives may influence deployment.",
-    "pubDate": "2026-12-21T15:22:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "ICANN Selects Interisle to Assess Name Collision Risks in 2026 New gTLD Round",
-    "link": "https://circleid.com/posts/icann&#45;selects&#45;interisle&#45;to&#45;assess&#45;name&#45;collision&#45;risks&#45;in&#45;2026&#45;new&#45;gtld&#45;round",
-    "description": "Interisle will assess every proposed top-level domain for potential conflicts with names used on private networks. Applications classified as high risk will be put on hold pending approval and implementation of mitigation measures.",
-    "pubDate": "2026-12-21T15:08:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "More Than One in Four Websites Hosted in China Still Lack HTTPS by Default",
-    "link": "https://circleid.com/posts/more&#45;than&#45;one&#45;in&#45;four&#45;websites&#45;hosted&#45;in&#45;china&#45;still&#45;lack&#45;https&#45;by&#45;default",
-    "description": "China trails the global average for default HTTPS adoption by 18.6 percentage points. Historical search engine policies, legacy infrastructure, and incomplete encryption deployments help explain the disparity as Chrome tightens security warnings.",
-    "pubDate": "2026-12-21T14:37:00.000Z",
     "source": "CircleID",
     "sourceIcon": "🔵"
   },
