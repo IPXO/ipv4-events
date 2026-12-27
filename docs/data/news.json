@@ -1,5 +1,13 @@
 [
   {
+    "title": "From Sovereign Internet to Sovereign AI: Russia&#8217;s Half-Working Playbook",
+    "link": "https://circleid.com/posts/from&#45;sovereign&#45;internet&#45;to&#45;sovereign&#45;ai&#45;russias&#45;half&#45;working&#45;playbook",
+    "description": "Russia is extending its Internet sovereignty strategy to artificial intelligence, but dependence on foreign chips, competing regulatory demands and infrastructure vulnerabilities could undermine its ambitions and deepen its reliance on China.",
+    "pubDate": "2026-12-26T15:19:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
     "title": "Environmental Groups Ask FCC to Reverse Conditional Approval of SpaceX’s Million-Satellite Data Center Network",
     "link": "https://circleid.com/posts/environmental&#45;groups&#45;ask&#45;fcc&#45;to&#45;reverse&#45;conditional&#45;approval&#45;of&#45;spacexs&#45;million&#45;satellite&#45;data&#45;center&#45;network",
     "description": "Three environmental groups are challenging the FCC's conditional authorization of SpaceX's proposed orbital data centers, arguing that regulators inadequately assessed the cumulative effects of satellite launches, atmospheric reentry and interference with astronomy.",
@@ -142,14 +150,6 @@
     "pubDate": "2026-12-22T07:35:16.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
-  },
-  {
-    "title": "ICANN Rethinks DNS Root Signing Algorithm and Timeline as Quantum Concerns Grow",
-    "link": "https://circleid.com/posts/icann&#45;rethinks&#45;dns&#45;root&#45;signing&#45;algorithm&#45;and&#45;timeline&#45;as&#45;quantum&#45;concerns&#45;grow",
-    "description": "ICANN is reassessing plans to adopt elliptic curve cryptography for the DNS root zone, as the proposed algorithm would remain vulnerable to quantum computing and require a subsequent transition to quantum-resistant cryptography.",
-    "pubDate": "2026-12-22T01:55:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "Introducing global rate limiting",
