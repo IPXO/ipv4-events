@@ -1,5 +1,13 @@
 [
   {
+    "title": "Three of the best: RPKI",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "RPKI is now old enough to be examined rather than promoted. These three posts look at what it does to the routing system, who keeps it running, and what happens when the weak link is a person rather than a protocol.",
+    "pubDate": "2026-12-27T22:45:00.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
     "title": "From Sovereign Internet to Sovereign AI: Russia&#8217;s Half-Working Playbook",
     "link": "https://circleid.com/posts/from&#45;sovereign&#45;internet&#45;to&#45;sovereign&#45;ai&#45;russias&#45;half&#45;working&#45;playbook",
     "description": "Russia is extending its Internet sovereignty strategy to artificial intelligence, but dependence on foreign chips, competing regulatory demands and infrastructure vulnerabilities could undermine its ambitions and deepen its reliance on China.",
@@ -302,14 +310,6 @@
     "pubDate": "2026-12-15T11:50:00.000Z",
     "source": "IETF",
     "sourceIcon": "📋"
-  },
-  {
-    "title": "RootViz source code and daily datasets now available",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "Guest Post: SIDN Labs has released the RootViz source code and daily datasets, giving researchers and network operators new ways to analyse DNS root server reachability and latency. The release also includes API access to aggregated measurement results.",
-    "pubDate": "2026-12-15T03:31:31.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
   },
   {
     "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
