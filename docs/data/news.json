@@ -1,5 +1,37 @@
 [
   {
+    "title": "Three of the best: Podcasts",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "In 2026, the PING podcast covered a wide range: Students taking their first steps in Internet standards, engineers working out how IP networking could work in deep space, security researchers tracking attacks on networks closer to home, and much more. Here are three episodes from…",
+    "pubDate": "2026-12-29T22:45:00.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "Google Discloses Theft of Gemini 4 Model Code From Cloud Testing Environment",
+    "link": "https://circleid.com/posts/google&#45;discloses&#45;theft&#45;of&#45;gemini&#45;4&#45;model&#45;code&#45;from&#45;cloud&#45;testing&#45;environment",
+    "description": "An attacker exploited a vulnerability involving an employee credential to steal code from two Gemini 4 models. Google found no evidence of customer data exposure but has not disclosed whether model weights were stolen.",
+    "pubDate": "2026-12-29T15:40:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Ericsson CEO Urges Europe&#8217;s Telecom Operators to Unite Against Musk&#8217;s Starlink",
+    "link": "https://circleid.com/posts/ericsson&#45;ceo&#45;urges&#45;europes&#45;telecom&#45;operators&#45;to&#45;unite&#45;against&#45;musks&#45;starlink",
+    "description": "Ericsson CEO Per Narvinger warns that Europe's fragmented mobile markets limit investment in next-generation networks, leaving carriers at a disadvantage against satellite operators with global reach.",
+    "pubDate": "2026-12-29T15:31:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Why Successful SMS Delivery Can Hide Login Verification Fraud",
+    "link": "https://circleid.com/posts/why&#45;successful&#45;sms&#45;delivery&#45;can&#45;hide&#45;login&#45;verification&#45;fraud",
+    "description": "Underground fraud networks are exploiting dormant accounts to generate international SMS revenue. Research into their operations reveals how fragmented oversight among application providers, messaging intermediaries, and carriers can allow abuse to go undetected.",
+    "pubDate": "2026-12-29T14:42:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
     "title": "Three of the best: Post-quantum cryptography",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "In 2026, PQC moved closer to real networks and started appearing in DNSSEC, TLS handshakes, and vendor pilots. These three posts examine what that means for operators.",
@@ -72,14 +104,6 @@
     "sourceIcon": "🔵"
   },
   {
-    "title": "Why Taiwan Needs More Than Subsidies to Speed Up Subsea Cable Repairs",
-    "link": "https://circleid.com/posts/why&#45;taiwan&#45;needs&#45;more&#45;than&#45;subsidies&#45;to&#45;speed&#45;up&#45;subsea&#45;cable&#45;repairs",
-    "description": "Taiwan offers financial incentives for faster subsea cable repairs, but operators still depend on shared regional vessels. Standby contracts, specialized crew training and closer regional cooperation could help narrow the gap in national preparedness.",
-    "pubDate": "2026-12-25T15:50:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "DNSSEC with ECDSA P-384",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "We conducted tests in parallel of end-user support of DNSSEC using ECDSA P-256 and P-384. The pool of users who use DNS infrastructure that can validate digital signatures signed using ECDSA P-384 is large enough to support DNSSEC signing using this algorithm.",
@@ -110,22 +134,6 @@
     "pubDate": "2026-12-23T20:11:04.000Z",
     "source": "Cloudflare",
     "sourceIcon": "☁️"
-  },
-  {
-    "title": "When Hackers Start Delegating to AI",
-    "link": "https://circleid.com/posts/when&#45;hackers&#45;start&#45;delegating&#45;to&#45;ai",
-    "description": "As AI accelerates cyberattacks, a domain registrar operator proposes testing whether AI-generated shift handovers can help defenders identify outdated customer approvals and prevent unauthorized DNS changes without disrupting legitimate services.",
-    "pubDate": "2026-12-23T19:06:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Pierre, What Exactly Did ICANN Produce?",
-    "link": "https://circleid.com/posts/pierre&#45;what&#45;exactly&#45;did&#45;icann&#45;produce",
-    "description": "ICANN helped finance Smart Africa's Internet Governance Blueprint. Contrasting accounts of its role raise questions about institutional neutrality, AFRINIC's independence and whether its members could reject the proposed reforms.",
-    "pubDate": "2026-12-23T18:55:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "Three of the best: &#8216;How to…&#8217;",
@@ -238,14 +246,6 @@
     "pubDate": "2026-12-17T13:26:47.000Z",
     "source": "RIPE Labs",
     "sourceIcon": "🌍"
-  },
-  {
-    "title": "Prioritizing MASQUE flows with client-relay cooperation",
-    "link": "https://blog.apnic.net/category/tech-matters/",
-    "description": "Guest Post: MASQUE can do more than tunnel. Researchers show how client-relay cooperation brings QUIC features to tunnelled traffic.",
-    "pubDate": "2026-12-17T04:03:56.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
   },
   {
     "title": "How Safe Are Our Organisations from US Sanctions?",
