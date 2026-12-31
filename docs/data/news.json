@@ -1,5 +1,61 @@
 [
   {
+    "title": "Three of the best: New authors",
+    "link": "https://blog.apnic.net/category/tech-matters/",
+    "description": "Every year brings new voices to the APNIC Blog. These three posts were the first their authors published with us, and each one takes a familiar question somewhere unexpected.",
+    "pubDate": "2026-12-30T22:45:00.000Z",
+    "source": "APNIC",
+    "sourceIcon": "🌏"
+  },
+  {
+    "title": "Cloudflare DMARC CNAME-TXT Conflict",
+    "link": "https://circleid.com/posts/cloudflare&#45;dmarc&#45;cname&#45;txt&#45;conflict",
+    "description": "Cloudflare allows conflicting DNS records that can silently override a domain's DMARC rejection policy. Automated email platform setup can introduce the conflict, leaving domains vulnerable to spoofing while standard DMARC checks report a valid configuration.",
+    "pubDate": "2026-12-30T16:02:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "SpaceX Plans to Extend Starlink’s Reach to the Moon With Lunarlink",
+    "link": "https://circleid.com/posts/spacex&#45;plans&#45;to&#45;extend&#45;starlinks&#45;reach&#45;to&#45;the&#45;moon&#45;with&#45;lunarlink",
+    "description": "SpaceX proposes deploying 288 satellites around the Moon and 317 in cislunar space, routing most traffic through Starlink while seeking regulatory waivers for access to federally reserved spectrum.",
+    "pubDate": "2026-12-30T15:43:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "U.S. State of Wyoming Declares Emergency, Mobilizes National Guard After Suspected AI-Assisted Cyberattacks",
+    "link": "https://circleid.com/posts/us&#45;state&#45;of&#45;wyoming&#45;declares&#45;emergency&#45;after&#45;suspected&#45;ai&#45;assisted&#45;cyberattacks",
+    "description": "Wyoming became the fourth U.S. state to declare an emergency over cyberattacks in December, following suspected AI-assisted intrusions that compromised personal information and targeted cryptographic keys protecting government web traffic.",
+    "pubDate": "2026-12-30T15:09:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Kremlin Warned Musk That Starlink Satellites Could Become Targets, WSJ Reports",
+    "link": "https://circleid.com/posts/kremlin&#45;warned&#45;musk&#45;that&#45;starlink&#45;satellites&#45;could&#45;become&#45;targets&#45;wsj&#45;reports",
+    "description": "The Kremlin reportedly warned Elon Musk that Russia could target Starlink satellites over Ukrainian drone strikes. SpaceX separately attributed restrictions on satellite connectivity in Ukraine to violations of its U.S. military contract.",
+    "pubDate": "2026-12-30T14:56:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Can Starlink Alone Provide Universal Broadband for Rural America?",
+    "link": "https://circleid.com/posts/can&#45;starlink&#45;alone&#45;provide&#45;universal&#45;broadband&#45;for&#45;rural&#45;america",
+    "description": "SpaceX argues that Starlink has solved America's rural broadband gap, but questions about affordability, installation costs, network capacity, and competition challenge the case for ending federal broadband infrastructure funding.",
+    "pubDate": "2026-12-30T14:07:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "CSC Urges NIST to Include Domain and DNS Risks in AI Security Frameworks",
+    "link": "https://circleid.com/posts/csc&#45;urges&#45;nist&#45;to&#45;include&#45;domain&#45;and&#45;dns&#45;risks&#45;in&#45;ai&#45;security&#45;frameworks",
+    "description": "In feedback to NIST, CSC argues that AI security frameworks must account for risks involving domain names, DNS, digital identities, and certificates as autonomous agents increasingly rely on external services to perform tasks.",
+    "pubDate": "2026-12-30T13:40:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
     "title": "Three of the best: Podcasts",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "In 2026, the PING podcast covered a wide range: Students taking their first steps in Internet standards, engineers working out how IP networking could work in deep space, security researchers tracking attacks on networks closer to home, and much more. Here are three episodes from…",
@@ -48,60 +104,12 @@
     "sourceIcon": "🔵"
   },
   {
-    "title": "Google DeepMind Moves to Block Gemini From Helping Break Widely Used Encryption",
-    "link": "https://circleid.com/posts/google&#45;deepmind&#45;moves&#45;to&#45;block&#45;gemini&#45;from&#45;helping&#45;break&#45;widely&#45;used&#45;encryption",
-    "description": "Google DeepMind is restricting Gemini's assistance with cryptanalysis, including certain mathematical research that could undermine widely used encryption, while preserving access for defensive security work and migration to post-quantum cryptography.",
-    "pubDate": "2026-12-28T16:10:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "India&#8217;s IT Minister Says Generative AI Calls for a Rethink of Privacy Laws",
-    "link": "https://circleid.com/posts/indias&#45;it&#45;minister&#45;says&#45;generative&#45;ai&#45;calls&#45;for&#45;a&#45;rethink&#45;of&#45;privacy&#45;laws",
-    "description": "India's IT minister says generative AI has exposed gaps in the country's privacy legislation. He also backs mandatory messaging interoperability and expects new online safety rules to take effect in 2027.",
-    "pubDate": "2026-12-28T16:04:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "Three of the best: RPKI",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "RPKI is now old enough to be examined rather than promoted. These three posts look at what it does to the routing system, who keeps it running, and what happens when the weak link is a person rather than a protocol.",
     "pubDate": "2026-12-27T22:45:00.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
-  },
-  {
-    "title": "From Sovereign Internet to Sovereign AI: Russia&#8217;s Half-Working Playbook",
-    "link": "https://circleid.com/posts/from&#45;sovereign&#45;internet&#45;to&#45;sovereign&#45;ai&#45;russias&#45;half&#45;working&#45;playbook",
-    "description": "Russia is extending its Internet sovereignty strategy to artificial intelligence, but dependence on foreign chips, competing regulatory demands and infrastructure vulnerabilities could undermine its ambitions and deepen its reliance on China.",
-    "pubDate": "2026-12-26T15:19:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Environmental Groups Ask FCC to Reverse Conditional Approval of SpaceX’s Million-Satellite Data Center Network",
-    "link": "https://circleid.com/posts/environmental&#45;groups&#45;ask&#45;fcc&#45;to&#45;reverse&#45;conditional&#45;approval&#45;of&#45;spacexs&#45;million&#45;satellite&#45;data&#45;center&#45;network",
-    "description": "Three environmental groups are challenging the FCC's conditional authorization of SpaceX's proposed orbital data centers, arguing that regulators inadequately assessed the cumulative effects of satellite launches, atmospheric reentry and interference with astronomy.",
-    "pubDate": "2026-12-25T16:40:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Stronger DNSSEC Signatures Could Leave Millions of Users With Less Protection",
-    "link": "https://circleid.com/posts/stronger&#45;dnssec&#45;signatures&#45;could&#45;leave&#45;millions&#45;of&#45;users&#45;with&#45;less&#45;protection",
-    "description": "Geoff Huston's study of 160 million DNSSEC measurements finds nearly equal global support for two signing algorithms, but substantial differences across individual networks could complicate the adoption of stronger signatures.",
-    "pubDate": "2026-12-25T16:29:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Can AI Transform Healthcare Without Widening Inequality? A Perspective From Ghana",
-    "link": "https://circleid.com/posts/can&#45;ai&#45;transform&#45;healthcare&#45;without&#45;widening&#45;inequality&#45;a&#45;perspective&#45;from&#45;ghana",
-    "description": "As Ghana explores AI in healthcare, uneven Internet connectivity, patient privacy concerns and gaps in institutional capacity raise questions about whether its healthcare system is ready to deploy these technologies responsibly and equitably.",
-    "pubDate": "2026-12-25T16:03:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "DNSSEC with ECDSA P-384",
@@ -220,14 +228,6 @@
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "Guest Post: When an AI model outgrows a single GPU server, adding a high-performance network isn’t necessarily the first step. Understanding how the model is split, measuring its performance, and scaling progressively can help you decide when standard Ethernet is enough and when …",
     "pubDate": "2026-12-18T04:41:16.000Z",
-    "source": "APNIC",
-    "sourceIcon": "🌏"
-  },
-  {
-    "title": "ICANN seeks candidates for nine leadership positions in 2027",
-    "link": "https://blog.apnic.net/category/community/",
-    "description": "ICANN's Nominating Committee has opened applications for nine leadership positions in 2027.",
-    "pubDate": "2026-12-18T00:30:00.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
   },
