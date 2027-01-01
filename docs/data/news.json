@@ -1,5 +1,53 @@
 [
   {
+    "title": "Does Internet Architecture Need a Digital Trust Plane for AI Agents?",
+    "link": "https://circleid.com/posts/does&#45;internet&#45;architecture&#45;need&#45;a&#45;digital&#45;trust&#45;plane&#45;for&#45;ai&#45;agents",
+    "description": "Anthropic's device fingerprinting experiment raises broader questions about whether existing Internet architectures can adequately govern privacy, delegated authority, and accountability as autonomous AI agents increasingly act on behalf of users.",
+    "pubDate": "2026-12-31T20:10:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "U.S. Accelerates Cryptography Phaseout as ICANN Reconsiders DNS Root Signing Algorithm",
+    "link": "https://circleid.com/posts/u.s&#45;accelerates&#45;cryptography&#45;phaseout&#45;as&#45;icann&#45;reconsiders&#45;dns&#45;root&#45;signing&#45;algorithm",
+    "description": "Five U.S. agencies are urging faster migration to post-quantum cryptography, with NIST setting a 2027 deadline for phasing out P-256, the algorithm ICANN had proposed for signing the DNS root zone.",
+    "pubDate": "2026-12-31T18:40:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Google Moves to Make Post-Quantum Encryption the Android Default Starting in January",
+    "link": "https://circleid.com/posts/google&#45;moves&#45;to&#45;make&#45;post&#45;quantum&#45;encryption&#45;the&#45;android&#45;default&#45;starting&#45;in&#45;january",
+    "description": "Google plans to extend post-quantum encryption to supported Android devices in January 2027 through Google Play system updates, while introducing certificate requirements that could force website operators to replace existing certificates.",
+    "pubDate": "2026-12-31T16:25:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "The Software Emergency: AI Makes Outdated Software a Growing Threat",
+    "link": "https://circleid.com/posts/the&#45;software&#45;emergency&#45;ai&#45;makes&#45;outdated&#45;software&#45;a&#45;growing&#45;threat",
+    "description": "As AI accelerates the discovery and exploitation of software vulnerabilities, outdated systems and slow patching could increasingly force banks, utilities, and governments to shut down essential online services to protect themselves.",
+    "pubDate": "2026-12-31T16:09:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": ".WEB Is Coming: What .COM Owners Should Know before January 12",
+    "link": "https://circleid.com/posts/dot&#45;web&#45;is&#45;coming&#45;what&#45;dot&#45;com&#45;owners&#45;should&#45;know",
+    "description": "Verisign's .WEB priority access opens January 12, giving eligible .com owners an opportunity to secure matching domains. Renewal costs, registrar requirements, and trademark risks complicate the decision.",
+    "pubDate": "2026-12-31T15:36:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "AI in Healthcare: Why Internet Governance Matters as Much as Medical Innovation",
+    "link": "https://circleid.com/posts/ai&#45;in&#45;healthcare&#45;why&#45;internet&#45;governance&#45;matters&#45;as&#45;much&#45;as&#45;medical&#45;innovation",
+    "description": "As African countries explore AI in healthcare, reliable connectivity, patient data protection, cybersecurity, and institutional accountability will help determine which communities benefit from medical innovation and who governs the infrastructure behind it.",
+    "pubDate": "2026-12-31T15:35:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
     "title": "Three of the best: New authors",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "Every year brings new voices to the APNIC Blog. These three posts were the first their authors published with us, and each one takes a familiar question somewhere unexpected.",
@@ -40,22 +88,6 @@
     "sourceIcon": "🔵"
   },
   {
-    "title": "Can Starlink Alone Provide Universal Broadband for Rural America?",
-    "link": "https://circleid.com/posts/can&#45;starlink&#45;alone&#45;provide&#45;universal&#45;broadband&#45;for&#45;rural&#45;america",
-    "description": "SpaceX argues that Starlink has solved America's rural broadband gap, but questions about affordability, installation costs, network capacity, and competition challenge the case for ending federal broadband infrastructure funding.",
-    "pubDate": "2026-12-30T14:07:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "CSC Urges NIST to Include Domain and DNS Risks in AI Security Frameworks",
-    "link": "https://circleid.com/posts/csc&#45;urges&#45;nist&#45;to&#45;include&#45;domain&#45;and&#45;dns&#45;risks&#45;in&#45;ai&#45;security&#45;frameworks",
-    "description": "In feedback to NIST, CSC argues that AI security frameworks must account for risks involving domain names, DNS, digital identities, and certificates as autonomous agents increasingly rely on external services to perform tasks.",
-    "pubDate": "2026-12-30T13:40:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "Three of the best: Podcasts",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "In 2026, the PING podcast covered a wide range: Students taking their first steps in Internet standards, engineers working out how IP networking could work in deep space, security researchers tracking attacks on networks closer to home, and much more. Here are three episodes from…",
@@ -64,44 +96,12 @@
     "sourceIcon": "🌏"
   },
   {
-    "title": "Google Discloses Theft of Gemini 4 Model Code From Cloud Testing Environment",
-    "link": "https://circleid.com/posts/google&#45;discloses&#45;theft&#45;of&#45;gemini&#45;4&#45;model&#45;code&#45;from&#45;cloud&#45;testing&#45;environment",
-    "description": "An attacker exploited a vulnerability involving an employee credential to steal code from two Gemini 4 models. Google found no evidence of customer data exposure but has not disclosed whether model weights were stolen.",
-    "pubDate": "2026-12-29T15:40:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Ericsson CEO Urges Europe&#8217;s Telecom Operators to Unite Against Musk&#8217;s Starlink",
-    "link": "https://circleid.com/posts/ericsson&#45;ceo&#45;urges&#45;europes&#45;telecom&#45;operators&#45;to&#45;unite&#45;against&#45;musks&#45;starlink",
-    "description": "Ericsson CEO Per Narvinger warns that Europe's fragmented mobile markets limit investment in next-generation networks, leaving carriers at a disadvantage against satellite operators with global reach.",
-    "pubDate": "2026-12-29T15:31:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Why Successful SMS Delivery Can Hide Login Verification Fraud",
-    "link": "https://circleid.com/posts/why&#45;successful&#45;sms&#45;delivery&#45;can&#45;hide&#45;login&#45;verification&#45;fraud",
-    "description": "Underground fraud networks are exploiting dormant accounts to generate international SMS revenue. Research into their operations reveals how fragmented oversight among application providers, messaging intermediaries, and carriers can allow abuse to go undetected.",
-    "pubDate": "2026-12-29T14:42:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
     "title": "Three of the best: Post-quantum cryptography",
     "link": "https://blog.apnic.net/category/tech-matters/",
     "description": "In 2026, PQC moved closer to real networks and started appearing in DNSSEC, TLS handshakes, and vendor pilots. These three posts examine what that means for operators.",
     "pubDate": "2026-12-28T22:45:00.000Z",
     "source": "APNIC",
     "sourceIcon": "🌏"
-  },
-  {
-    "title": "The Right to Unplug: Internet Governance Needs a Sovereign Circuit Breaker",
-    "link": "https://circleid.com/posts/the&#45;right&#45;to&#45;unplug&#45;internet&#45;governance&#45;needs&#45;a&#45;sovereign&#45;circuit&#45;breaker",
-    "description": "Recent cyberattacks have exposed a gap in Internet governance. Governments need clearly defined authority to disconnect critical systems in emergencies, subject to international rules, time limits, judicial review, and human rights safeguards.",
-    "pubDate": "2026-12-28T22:12:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
   },
   {
     "title": "Three of the best: RPKI",
