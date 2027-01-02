@@ -1,5 +1,21 @@
 [
   {
+    "title": "Welcome to 2027: The Quasi-Quantum Days",
+    "link": "https://circleid.com/posts/welcome&#45;to&#45;2027&#45;the&#45;quasi&#45;quantum&#45;days",
+    "description": "AI-assisted mathematical discoveries could threaten widely deployed encryption before quantum computers become capable of breaking it, underscoring the need to accelerate the transition to post-quantum cryptography and prioritize cryptographic agility.",
+    "pubDate": "2027-01-01T16:42:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
+    "title": "Internet’s Previous DNSSEC Root Key Set for Revocation January 11",
+    "link": "https://circleid.com/posts/internets&#45;previous&#45;dnssec&#45;root&#45;key&#45;set&#45;for&#45;revocation&#45;january&#45;11",
+    "description": "The key that helped secure the Internet's Domain Name System for eight years is scheduled for revocation on January 11, with its removal from the root zone set for March 22.",
+    "pubDate": "2027-01-01T16:05:00.000Z",
+    "source": "CircleID",
+    "sourceIcon": "🔵"
+  },
+  {
     "title": "Does Internet Architecture Need a Digital Trust Plane for AI Agents?",
     "link": "https://circleid.com/posts/does&#45;internet&#45;architecture&#45;need&#45;a&#45;digital&#45;trust&#45;plane&#45;for&#45;ai&#45;agents",
     "description": "Anthropic's device fingerprinting experiment raises broader questions about whether existing Internet architectures can adequately govern privacy, delegated authority, and accountability as autonomous AI agents increasingly act on behalf of users.",
@@ -68,22 +84,6 @@
     "link": "https://circleid.com/posts/spacex&#45;plans&#45;to&#45;extend&#45;starlinks&#45;reach&#45;to&#45;the&#45;moon&#45;with&#45;lunarlink",
     "description": "SpaceX proposes deploying 288 satellites around the Moon and 317 in cislunar space, routing most traffic through Starlink while seeking regulatory waivers for access to federally reserved spectrum.",
     "pubDate": "2026-12-30T15:43:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "U.S. State of Wyoming Declares Emergency, Mobilizes National Guard After Suspected AI-Assisted Cyberattacks",
-    "link": "https://circleid.com/posts/us&#45;state&#45;of&#45;wyoming&#45;declares&#45;emergency&#45;after&#45;suspected&#45;ai&#45;assisted&#45;cyberattacks",
-    "description": "Wyoming became the fourth U.S. state to declare an emergency over cyberattacks in December, following suspected AI-assisted intrusions that compromised personal information and targeted cryptographic keys protecting government web traffic.",
-    "pubDate": "2026-12-30T15:09:00.000Z",
-    "source": "CircleID",
-    "sourceIcon": "🔵"
-  },
-  {
-    "title": "Kremlin Warned Musk That Starlink Satellites Could Become Targets, WSJ Reports",
-    "link": "https://circleid.com/posts/kremlin&#45;warned&#45;musk&#45;that&#45;starlink&#45;satellites&#45;could&#45;become&#45;targets&#45;wsj&#45;reports",
-    "description": "The Kremlin reportedly warned Elon Musk that Russia could target Starlink satellites over Ukrainian drone strikes. SpaceX separately attributed restrictions on satellite connectivity in Ukraine to violations of its U.S. military contract.",
-    "pubDate": "2026-12-30T14:56:00.000Z",
     "source": "CircleID",
     "sourceIcon": "🔵"
   },
